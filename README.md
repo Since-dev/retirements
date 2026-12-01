@@ -2,7 +2,7 @@
 
 Every dated AI model retirement, provider API removal and runtime end of life that [Since.dev](https://since.dev) tracks, with the replacement where there is one and the source that states it. Updated daily.
 
-As of Nov 30, 2026: 9,155 dates across 533 providers, 614 for AI models, 85 for provider APIs and 8,456 for runtimes and other software.
+As of Dec 1, 2026: 9,153 dates across 533 providers, 614 for AI models, 85 for provider APIs and 8,454 for runtimes and other software.
 
 A model often retires on different dates on different platforms (the provider's own API, Azure, Amazon Bedrock, Google Vertex AI), so each platform's date is its own entry.
 
@@ -10,14 +10,6 @@ A model often retires on different dates on different platforms (the provider's 
 
 | Date | What | Replacement |
 | --- | --- | --- |
-| Nov 30, 2026 | [Evals dashboard and API is removed on 2026-11-30](https://since.dev/calendar/openai/api.openai.com/evals-dashboard-and-api) |  |
-| Nov 30, 2026 | [claude-sonnet-4-5 on Vertex AI: retirement 2026-11-30](https://since.dev/calendar/anthropic/claude-sonnet-4-5/vertex) |  |
-| Nov 30, 2026 | [Agent Builder is removed on 2026-11-30](https://since.dev/calendar/openai/api.openai.com/agent-builder) | `Agents SDK or ChatGPT Workspace Agents` |
-| Nov 30, 2026 | [reusable prompt objects is removed on 2026-11-30](https://since.dev/calendar/openai/api.openai.com/reusable-prompt-objects) |  |
-| Nov 30, 2026 | [v1/prompts API is removed on 2026-11-30](https://since.dev/calendar/openai/api.openai.com/v1-prompts-api) |  |
-| Nov 30, 2026 | [claude-sonnet-4-5-20250929 on Claude API: retirement 2026-11-30](https://since.dev/calendar/anthropic/claude-sonnet-4-5-20250929) | `claude-sonnet-5-5` |
-| Nov 30, 2026 | [claude-sonnet-4-5 on Microsoft Foundry: retirement 2026-11-30](https://since.dev/calendar/anthropic/claude-sonnet-4-5/azure) | `claude-sonnet-5-5` |
-| Nov 30, 2026 | [twelvelabs.marengo-embed-2-7-v1:0 on Amazon Bedrock: retirement 2026-11-30 in ap-northeast-2, eu-west-1 and us-east-1](https://since.dev/calendar/twelvelabs/twelvelabs.marengo-embed-2-7-v1-0/bedrock) |  |
 | Dec 1, 2026 | [gemini-2.5-pro on Gemini API: requests routed to gemini-3.8-flash from 2026-12-01](https://since.dev/calendar/google/gemini-2.5-pro/gemini) | `gemini-3.8-flash` |
 | Dec 1, 2026 | [chatgpt-image-latest on OpenAI API: retirement 2026-12-01](https://since.dev/calendar/openai/chatgpt-image-latest) | `gpt-image-2.6-sunburst or gpt-image-2.6-flare` |
 | Dec 1, 2026 | [gpt-image-1.5-2025-12-16 on OpenAI API: retirement 2026-12-01](https://since.dev/calendar/openai/gpt-image-1.5-2025-12-16) | `gpt-image-2.6-sunburst or gpt-image-2.6-flare` |
@@ -40,6 +32,14 @@ A model often retires on different dates on different platforms (the provider's 
 | Dec 11, 2026 | [o3-2025-04-16 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3-2025-04-16) | `gpt-6.1-sol` |
 | Dec 11, 2026 | [gpt-5-pro on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-pro) | `gpt-6.1-sol (reasoning.mode: pro) in the Responses API` |
 | Dec 11, 2026 | [o3-pro-2025-06-10 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3-pro-2025-06-10) | `gpt-6.1-sol (reasoning.mode: pro) in the Responses API` |
+| Dec 11, 2026 | [gpt-5-nano-2025-08-07 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-nano-2025-08-07) | `gpt-6-luna` |
+| Dec 11, 2026 | [gpt-5-nano on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-nano) | `gpt-6-luna` |
+| Dec 13, 2026 | [gemini-live-2.5-flash-native-audio on Vertex AI: retirement no sooner than 2026-12-13](https://since.dev/calendar/google/gemini-live-2.5-flash-native-audio/vertex) | `gemini-3.8-live` |
+| Dec 15, 2026 | [self-serve fine-tuning is removed on 2026-12-15](https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning) |  |
+| Dec 15, 2026 | [self-serve fine-tuning jobs is removed on 2026-12-15](https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning-jobs) |  |
+| Dec 15, 2026 | [whisper on Microsoft Foundry: retirement 2026-12-15](https://since.dev/calendar/openai/whisper/azure) |  |
+| Dec 15, 2026 | [Cohere-parse-v5 on Microsoft Foundry: retirement 2026-12-15](https://since.dev/calendar/cohere/cohere-parse-v5/azure) |  |
+| Dec 15, 2026 | [tts-hd on Microsoft Foundry: retirement 2026-12-15](https://since.dev/calendar/openai/tts-hd/azure) |  |
 
 The full list, with a page for every date: [since.dev/calendar](https://since.dev/calendar).
 
@@ -66,7 +66,7 @@ Each JSON file is an array with one entry per line.
 - For any public GitHub repository, a scan shows which of these dates its code hits: [since.dev/scan](https://since.dev/scan)
 
 ```sh
-curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-11-30") | {modelId, date, replacement}'
+curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-12-01") | {modelId, date, replacement}'
 ```
 
 ## License
