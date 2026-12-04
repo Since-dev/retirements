@@ -2,7 +2,7 @@
 
 Every dated AI model retirement, provider API removal and runtime end of life that [Since.dev](https://since.dev) tracks, with the replacement where there is one and the source that states it. Updated daily.
 
-As of Dec 3, 2026: 9,172 dates across 533 providers, 617 for AI models, 85 for provider APIs and 8,470 for runtimes and other software.
+As of Dec 4, 2026: 9,175 dates across 533 providers, 617 for AI models, 85 for provider APIs and 8,473 for runtimes and other software.
 
 A model often retires on different dates on different platforms (the provider's own API, Azure, Amazon Bedrock, Google Vertex AI), so each platform's date is its own entry.
 
@@ -10,8 +10,6 @@ A model often retires on different dates on different platforms (the provider's 
 
 | Date | What | Replacement |
 | --- | --- | --- |
-| Dec 3, 2026 | [DeepSeek-V4-Flash-0731-2026-07-31 on Microsoft Foundry: retirement 2026-12-03](https://since.dev/calendar/deepseek/deepseek-v4-flash-0731-2026-07-31/azure) |  |
-| Dec 3, 2026 | [gemini-omni-1.1-flash on Gemini API: requests routed to gemini-omni-1.2-flash from 2026-12-03](https://since.dev/calendar/google/gemini-omni-1.1-flash/gemini) | `gemini-omni-1.2-flash` |
 | Dec 4, 2026 | [MAI-Transcribe-2-Streaming-2026-08-06 on Microsoft Foundry: retirement 2026-12-04](https://since.dev/calendar/microsoft/mai-transcribe-2-streaming-2026-08-06/azure) |  |
 | Dec 8, 2026 | [gpt-chat-latest-2026-05-28 on Microsoft Foundry: retirement 2026-12-08](https://since.dev/calendar/openai/gpt-chat-latest-2026-05-28/azure) |  |
 | Dec 9, 2026 | [mistral-medium-2505 on Microsoft Foundry: retirement 2026-12-09](https://since.dev/calendar/mistral/mistral-medium-2505/azure) | `mistral-medium-3-5` |
@@ -40,6 +38,8 @@ A model often retires on different dates on different platforms (the provider's 
 | Dec 15, 2026 | [DeepSeek-V4.1-Flash-2026-09-10 on Microsoft Foundry: retirement 2026-12-15](https://since.dev/calendar/deepseek/deepseek-v4.1-flash-2026-09-10/azure) |  |
 | Dec 15, 2026 | [DeepSeek-V4-Pro-0813-2026-08-13 on Microsoft Foundry: retirement 2026-12-15](https://since.dev/calendar/deepseek/deepseek-v4-pro-0813-2026-08-13/azure) |  |
 | Dec 18, 2026 | [gemini-2.5-pro-preview-tts on Gemini API: retirement no sooner than 2026-12-18](https://since.dev/calendar/google/gemini-2.5-pro-preview-tts/gemini) | `gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts` |
+| Dec 18, 2026 | [gemini-2.5-flash-preview-tts on Gemini API: retirement no sooner than 2026-12-18](https://since.dev/calendar/google/gemini-2.5-flash-preview-tts/gemini) | `gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts` |
+| Dec 18, 2026 | [gemini-3.1-flash-tts-preview on Gemini API: retirement no sooner than 2026-12-18](https://since.dev/calendar/google/gemini-3.1-flash-tts-preview/gemini) | `gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts` |
 
 The full list, with a page for every date: [since.dev/calendar](https://since.dev/calendar).
 
@@ -66,7 +66,7 @@ Each JSON file is an array with one entry per line.
 - For any public GitHub repository, a scan shows which of these dates its code hits: [since.dev/scan](https://since.dev/scan)
 
 ```sh
-curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-12-03") | {modelId, date, replacement}'
+curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-12-04") | {modelId, date, replacement}'
 ```
 
 ## License
