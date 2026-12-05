@@ -2,7 +2,7 @@
 
 Every dated AI model retirement, provider API removal and runtime end of life that [Since.dev](https://since.dev) tracks, with the replacement where there is one and the source that states it. Updated daily.
 
-As of Dec 4, 2026: 9,175 dates across 533 providers, 617 for AI models, 85 for provider APIs and 8,473 for runtimes and other software.
+As of Dec 5, 2026: 9,184 dates across 533 providers, 617 for AI models, 85 for provider APIs and 8,482 for runtimes and other software.
 
 A model often retires on different dates on different platforms (the provider's own API, Azure, Amazon Bedrock, Google Vertex AI), so each platform's date is its own entry.
 
@@ -10,7 +10,6 @@ A model often retires on different dates on different platforms (the provider's 
 
 | Date | What | Replacement |
 | --- | --- | --- |
-| Dec 4, 2026 | [MAI-Transcribe-2-Streaming-2026-08-06 on Microsoft Foundry: retirement 2026-12-04](https://since.dev/calendar/microsoft/mai-transcribe-2-streaming-2026-08-06/azure) |  |
 | Dec 8, 2026 | [gpt-chat-latest-2026-05-28 on Microsoft Foundry: retirement 2026-12-08](https://since.dev/calendar/openai/gpt-chat-latest-2026-05-28/azure) |  |
 | Dec 9, 2026 | [mistral-medium-2505 on Microsoft Foundry: retirement 2026-12-09](https://since.dev/calendar/mistral/mistral-medium-2505/azure) | `mistral-medium-3-5` |
 | Dec 9, 2026 | [Ministral-3B on Microsoft Foundry: retirement 2026-12-09](https://since.dev/calendar/mistral/ministral-3b/azure) | `ministral-ministral-4b-instruct` |
@@ -40,6 +39,7 @@ A model often retires on different dates on different platforms (the provider's 
 | Dec 18, 2026 | [gemini-2.5-pro-preview-tts on Gemini API: retirement no sooner than 2026-12-18](https://since.dev/calendar/google/gemini-2.5-pro-preview-tts/gemini) | `gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts` |
 | Dec 18, 2026 | [gemini-2.5-flash-preview-tts on Gemini API: retirement no sooner than 2026-12-18](https://since.dev/calendar/google/gemini-2.5-flash-preview-tts/gemini) | `gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts` |
 | Dec 18, 2026 | [gemini-3.1-flash-tts-preview on Gemini API: retirement no sooner than 2026-12-18](https://since.dev/calendar/google/gemini-3.1-flash-tts-preview/gemini) | `gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts` |
+| Jan 5, 2027 | [FLUX.1-Kontext-pro on Microsoft Foundry: retirement 2027-01-05](https://since.dev/calendar/black-forest-labs/flux.1-kontext-pro/azure) |  |
 
 The full list, with a page for every date: [since.dev/calendar](https://since.dev/calendar).
 
@@ -52,7 +52,7 @@ The full list, with a page for every date: [since.dev/calendar](https://since.de
 | [`data/models.json`](data/models.json) | AI models only |
 | [`data/apis.json`](data/apis.json) | Provider APIs only |
 | [`data/runtimes.json`](data/runtimes.json) | Runtimes, languages, frameworks, databases and other software |
-| [`data/providers/`](data/providers) | One file per provider, such as `openai.json` |
+| [`data/providers/`](data/providers) | One file per provider, such as `openai.json`, and a table to read, such as [`openai.md`](data/providers/openai.md) |
 | [`data/schema.json`](data/schema.json) | The JSON Schema of one entry |
 
 Each JSON file is an array with one entry per line.
@@ -66,11 +66,11 @@ Each JSON file is an array with one entry per line.
 - For any public GitHub repository, a scan shows which of these dates its code hits: [since.dev/scan](https://since.dev/scan)
 
 ```sh
-curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-12-04") | {modelId, date, replacement}'
+curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-12-05") | {modelId, date, replacement}'
 ```
 
 ## License
 
 The data is licensed [CC BY 4.0](LICENSE): use it for anything, with credit to [Since.dev](https://since.dev/calendar). Some entries come from sources with their own licenses; [NOTICE](NOTICE) lists them. To cite it, see [CITATION.cff](CITATION.cff).
 
-Found a wrong date? Open an issue with the source, or write to support@since.dev.
+Found a wrong date? [Report it](https://github.com/Since-dev/retirements/issues/new?template=wrong-date.yml) with the source, or write to support@since.dev.

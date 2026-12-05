@@ -1,0 +1,26 @@
+name: Report a wrong date
+description: A date, a replacement or a source in this data is wrong or out of date.
+title: "Wrong date: "
+labels: ["wrong-date"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry
+      description: The model, API or release, and the platform if it is not the provider's own (for example gpt-4o on Azure).
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: The date or replacement here, and what it should be.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to the provider's own page that states the right date.
+    validations:
+      required: true
