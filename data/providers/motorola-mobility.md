@@ -1,6 +1,6 @@
 # Motorola Mobility retirement and end of life dates
 
-Every dated retirement, removal and end of life for Motorola Mobility that [Since.dev](https://since.dev) tracks, as of Dec 5, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`motorola-mobility.json`](motorola-mobility.json).
+Every dated retirement, removal and end of life for Motorola Mobility that [Since.dev](https://since.dev) tracks, as of Dec 6, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`motorola-mobility.json`](motorola-mobility.json).
 
 ## Coming up
 
@@ -109,6 +109,7 @@ Every dated retirement, removal and end of life for Motorola Mobility that [Sinc
 | Jun 30, 2032 | [Motorola Signature: end of life 2032-06-30](https://since.dev/calendar/motorola-mobility/motorola-signature) |  |  | [source](https://endoflife.date/motorola-mobility) |
 | Mar 31, 2033 | [Motorola razr Fold: end of life 2033-03-31](https://since.dev/calendar/motorola-mobility/motorola-razr-fold) |  |  | [source](https://endoflife.date/motorola-mobility) |
 | Mar 31, 2033 | [Motorola razr Fold 2026: end of life 2033-03-31](https://since.dev/calendar/motorola-mobility/motorola-razr-fold-2026) |  |  | [source](https://endoflife.date/motorola-mobility) |
+| Nov 30, 2033 | [Motorola Signature 27: end of life 2033-11-30](https://since.dev/calendar/motorola-mobility/motorola-signature-27) |  |  | [source](https://endoflife.date/motorola-mobility) |
 
 ## Passed
 

@@ -1,6 +1,6 @@
 # XCP-ng retirement and end of life dates
 
-Every dated retirement, removal and end of life for XCP-ng that [Since.dev](https://since.dev) tracks, as of Dec 5, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`xcp-ng.json`](xcp-ng.json).
+Every dated retirement, removal and end of life for XCP-ng that [Since.dev](https://since.dev) tracks, as of Dec 6, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`xcp-ng.json`](xcp-ng.json).
 
 ## Coming up
 

@@ -1,6 +1,6 @@
 # Red Hat JBoss Enterprise Application Platform retirement and end of life dates
 
-Every dated retirement, removal and end of life for Red Hat JBoss Enterprise Application Platform that [Since.dev](https://since.dev) tracks, as of Dec 5, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`redhat-jboss-eap.json`](redhat-jboss-eap.json).
+Every dated retirement, removal and end of life for Red Hat JBoss Enterprise Application Platform that [Since.dev](https://since.dev) tracks, as of Dec 6, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`redhat-jboss-eap.json`](redhat-jboss-eap.json).
 
 ## Coming up
 

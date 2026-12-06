@@ -1,6 +1,6 @@
 # Mistral AI retirement and end of life dates
 
-Every dated retirement, removal and end of life for Mistral AI that [Since.dev](https://since.dev) tracks, as of Dec 5, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`mistral.json`](mistral.json).
+Every dated retirement, removal and end of life for Mistral AI that [Since.dev](https://since.dev) tracks, as of Dec 6, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`mistral.json`](mistral.json).
 
 ## Coming up
 
@@ -48,7 +48,6 @@ Every dated retirement, removal and end of life for Mistral AI that [Since.dev](
 | May 31, 2026 | [mistral-ocr-2505 on Mistral API: retirement 2026-05-31](https://since.dev/calendar/mistral/mistral-ocr-2505) |  | `OCR 4.1` | [source](https://docs.mistral.ai/models) |
 | Apr 30, 2026 | [labs-mistral-small-creative on Mistral API: retirement 2026-04-30](https://since.dev/calendar/mistral/labs-mistral-small-creative) |  | `Ministral 3 (8B)` | [source](https://docs.mistral.ai/models) |
 | Mar 31, 2026 | [labs-devstral-small-2512 on Mistral API: retirement 2026-03-31](https://since.dev/calendar/mistral/labs-devstral-small-2512) |  | `Mistral Medium 3.5` | [source](https://docs.mistral.ai/models) |
-| Mar 31, 2026 | [labs-devstral-small-2512devstral-small-latest on Mistral API: retirement 2026-03-31](https://since.dev/calendar/mistral/labs-devstral-small-2512devstral-small-latest) |  | `Mistral Medium 3.5` | [source](https://docs.mistral.ai/models) |
 | Dec 31, 2025 | [ministral-3b-2410 on Mistral API: retirement 2025-12-31](https://since.dev/calendar/mistral/ministral-3b-2410) |  | `Ministral 3 (3B)` | [source](https://docs.mistral.ai/models) |
 | Dec 31, 2025 | [pixtral-12b-2409 on Mistral API: retirement 2025-12-31](https://since.dev/calendar/mistral/pixtral-12b-2409) |  | `Ministral 3 (14B)` | [source](https://docs.mistral.ai/models) |
 | Dec 31, 2025 | [mistral-ocr-2503 on Mistral API: retirement 2025-12-31](https://since.dev/calendar/mistral/mistral-ocr-2503) |  | `OCR 4.1` | [source](https://docs.mistral.ai/models) |
