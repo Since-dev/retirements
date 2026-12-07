@@ -1,6 +1,6 @@
 # Argo CD retirement and end of life dates
 
-Every dated retirement, removal and end of life for Argo CD that [Since.dev](https://since.dev) tracks, as of Dec 6, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`argo-cd.json`](argo-cd.json).
+Every dated retirement, removal and end of life for Argo CD that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`argo-cd.json`](argo-cd.json).
 
 ## Coming up
 
@@ -10,7 +10,7 @@ No dates ahead are listed right now.
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Nov 4, 2026 | [Argo CD 3.3: end of life 2026-11-04](https://since.dev/calendar/argo-cd/3.3) |  |  | [source](https://endoflife.date/argo-cd) |
+| Nov 3, 2026 | [Argo CD 3.3: end of life 2026-11-03](https://since.dev/calendar/argo-cd/3.3) |  |  | [source](https://endoflife.date/argo-cd) |
 | Aug 4, 2026 | [Argo CD 3.2: end of life 2026-08-04](https://since.dev/calendar/argo-cd/3.2) |  |  | [source](https://endoflife.date/argo-cd) |
 | May 5, 2026 | [Argo CD 3.1: end of life 2026-05-05](https://since.dev/calendar/argo-cd/3.1) |  |  | [source](https://endoflife.date/argo-cd) |
 | Feb 2, 2026 | [Argo CD 3.0: end of life 2026-02-02](https://since.dev/calendar/argo-cd/3.0) |  |  | [source](https://endoflife.date/argo-cd) |

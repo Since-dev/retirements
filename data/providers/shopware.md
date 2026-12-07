@@ -1,14 +1,14 @@
 # Shopware retirement and end of life dates
 
-Every dated retirement, removal and end of life for Shopware that [Since.dev](https://since.dev) tracks, as of Dec 6, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`shopware.json`](shopware.json).
+Every dated retirement, removal and end of life for Shopware that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`shopware.json`](shopware.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Feb 28, 2027 | [Shopware 6.5: end of life 2027-02-28](https://since.dev/calendar/shopware/6.5) |  |  | [source](https://endoflife.date/shopware) |
-| Feb 28, 2028 | [Shopware 6.7: end of life 2028-02-28](https://since.dev/calendar/shopware/6.7) |  |  | [source](https://endoflife.date/shopware) |
-| Feb 28, 2028 | [Shopware 6.6: end of life 2028-02-28](https://since.dev/calendar/shopware/6.6) |  |  | [source](https://endoflife.date/shopware) |
+| Jun 1, 2027 | [Shopware 6.5: end of life 2027-06-01](https://since.dev/calendar/shopware/6.5) |  |  | [source](https://endoflife.date/shopware) |
+| Jun 1, 2029 | [Shopware 6.6: end of life 2029-06-01](https://since.dev/calendar/shopware/6.6) |  |  | [source](https://endoflife.date/shopware) |
+| Jun 1, 2031 | [Shopware 6.7: end of life 2031-06-01](https://since.dev/calendar/shopware/6.7) |  |  | [source](https://endoflife.date/shopware) |
 
 ## Passed
 

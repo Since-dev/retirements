@@ -1,6 +1,6 @@
 # Ansible retirement and end of life dates
 
-Every dated retirement, removal and end of life for Ansible that [Since.dev](https://since.dev) tracks, as of Dec 6, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`ansible.json`](ansible.json).
+Every dated retirement, removal and end of life for Ansible that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`ansible.json`](ansible.json).
 
 ## Coming up
 
@@ -10,6 +10,7 @@ No dates ahead are listed right now.
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 1, 2026 | [Ansible 14: end of life 2026-12-01](https://since.dev/calendar/ansible/14) |  |  | [source](https://endoflife.date/ansible) |
 | Jun 18, 2026 | [Ansible 13: end of life 2026-06-18](https://since.dev/calendar/ansible/13) |  |  | [source](https://endoflife.date/ansible) |
 | Dec 9, 2025 | [Ansible 12: end of life 2025-12-09](https://since.dev/calendar/ansible/12) |  |  | [source](https://endoflife.date/ansible) |
 | Dec 9, 2025 | [Ansible 11: end of life 2025-12-09](https://since.dev/calendar/ansible/11) |  |  | [source](https://endoflife.date/ansible) |

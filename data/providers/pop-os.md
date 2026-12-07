@@ -1,6 +1,6 @@
 # Pop!_OS retirement and end of life dates
 
-Every dated retirement, removal and end of life for Pop!_OS that [Since.dev](https://since.dev) tracks, as of Dec 6, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`pop-os.json`](pop-os.json).
+Every dated retirement, removal and end of life for Pop!_OS that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`pop-os.json`](pop-os.json).
 
 ## Coming up
 

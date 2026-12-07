@@ -1,17 +1,17 @@
 # Artifactory retirement and end of life dates
 
-Every dated retirement, removal and end of life for Artifactory that [Since.dev](https://since.dev) tracks, as of Dec 6, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`artifactory.json`](artifactory.json).
+Every dated retirement, removal and end of life for Artifactory that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`artifactory.json`](artifactory.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
 | Jan 14, 2027 | [Artifactory 7.117: end of life 2027-01-14](https://since.dev/calendar/artifactory/7.117) |  |  | [source](https://endoflife.date/artifactory) |
-| Apr 30, 2027 | [Artifactory 7.133: end of life 2027-04-30](https://since.dev/calendar/artifactory/7.133) |  |  | [source](https://endoflife.date/artifactory) |
 | Apr 30, 2027 | [Artifactory 7.125: end of life 2027-04-30](https://since.dev/calendar/artifactory/7.125) |  |  | [source](https://endoflife.date/artifactory) |
+| Jul 22, 2027 | [Artifactory 7.133: end of life 2027-07-22](https://since.dev/calendar/artifactory/7.133) |  |  | [source](https://endoflife.date/artifactory) |
 | Oct 16, 2027 | [Artifactory 7.146: end of life 2027-10-16](https://since.dev/calendar/artifactory/7.146) |  |  | [source](https://endoflife.date/artifactory) |
-| Jan 27, 2028 | [Artifactory 7.173: end of life 2028-01-27](https://since.dev/calendar/artifactory/7.173) |  |  | [source](https://endoflife.date/artifactory) |
 | Jan 27, 2028 | [Artifactory 7.161: end of life 2028-01-27](https://since.dev/calendar/artifactory/7.161) |  |  | [source](https://endoflife.date/artifactory) |
+| Apr 26, 2028 | [Artifactory 7.173: end of life 2028-04-26](https://since.dev/calendar/artifactory/7.173) |  |  | [source](https://endoflife.date/artifactory) |
 
 ## Passed
 

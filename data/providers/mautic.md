@@ -1,6 +1,6 @@
 # Mautic retirement and end of life dates
 
-Every dated retirement, removal and end of life for Mautic that [Since.dev](https://since.dev) tracks, as of Dec 6, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`mautic.json`](mautic.json).
+Every dated retirement, removal and end of life for Mautic that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`mautic.json`](mautic.json).
 
 ## Coming up
 
@@ -14,7 +14,7 @@ No dates ahead are listed right now.
 | Sep 30, 2026 | [Mautic 7.2: end of life 2026-09-30](https://since.dev/calendar/mautic/7.2) |  |  | [source](https://endoflife.date/mautic) |
 | Jun 30, 2026 | [Mautic 7.1: end of life 2026-06-30](https://since.dev/calendar/mautic/7.1) |  |  | [source](https://endoflife.date/mautic) |
 | Jun 30, 2026 | [Mautic 5.2 (LTS): end of life 2026-06-30](https://since.dev/calendar/mautic/5.2) |  |  | [source](https://endoflife.date/mautic) |
-| Apr 14, 2026 | [Mautic 7.0: end of life 2026-04-14](https://since.dev/calendar/mautic/7.0) |  |  | [source](https://endoflife.date/mautic) |
+| Mar 31, 2026 | [Mautic 7.0: end of life 2026-03-31](https://since.dev/calendar/mautic/7.0) |  |  | [source](https://endoflife.date/mautic) |
 | Dec 31, 2024 | [Mautic 4.4: end of life 2024-12-31](https://since.dev/calendar/mautic/4.4) |  |  | [source](https://endoflife.date/mautic) |
 | Dec 2, 2024 | [Mautic 5.1: end of life 2024-12-02](https://since.dev/calendar/mautic/5.1) |  |  | [source](https://endoflife.date/mautic) |
 | Jun 13, 2024 | [Mautic 5.0: end of life 2024-06-13](https://since.dev/calendar/mautic/5.0) |  |  | [source](https://endoflife.date/mautic) |

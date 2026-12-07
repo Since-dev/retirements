@@ -1,6 +1,6 @@
 # InfluxDB retirement and end of life dates
 
-Every dated retirement, removal and end of life for InfluxDB that [Since.dev](https://since.dev) tracks, as of Dec 6, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`influxdb.json`](influxdb.json).
+Every dated retirement, removal and end of life for InfluxDB that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`influxdb.json`](influxdb.json).
 
 ## Coming up
 
@@ -10,6 +10,7 @@ No dates ahead are listed right now.
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Oct 2, 2026 | [InfluxDB 3.10: end of life 2026-10-02](https://since.dev/calendar/influxdb/3.10) |  |  | [source](https://endoflife.date/influxdb) |
 | Jul 30, 2026 | [InfluxDB 3.9: end of life 2026-07-30](https://since.dev/calendar/influxdb/3.9) |  |  | [source](https://endoflife.date/influxdb) |
 | Jun 17, 2026 | [InfluxDB 3.8: end of life 2026-06-17](https://since.dev/calendar/influxdb/3.8) |  |  | [source](https://endoflife.date/influxdb) |
 | Apr 2, 2026 | [InfluxDB 3.7: end of life 2026-04-02](https://since.dev/calendar/influxdb/3.7) |  |  | [source](https://endoflife.date/influxdb) |
