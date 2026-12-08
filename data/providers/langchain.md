@@ -1,12 +1,14 @@
 # LangChain retirement and end of life dates
 
-Every dated retirement, removal and end of life for LangChain that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`langchain.json`](langchain.json).
+Every dated retirement, removal and end of life for LangChain that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`langchain.json`](langchain.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Jan 31, 2027 | [LangChain: POST /api/v1/runs/group endpoint deprecated](https://since.dev/calendar/langchain/post-api-v1-runs-group-endpoint) |  | `Use POST /api/v2/threads/query to query threads instead.` | [source](https://docs.langchain.com/langsmith/changelog#october-26-november-2-2026) |
 | Jan 31, 2027 | [LangChain: POST /runs/query endpoint deprecated](https://since.dev/calendar/langchain/post-runs-query-endpoint) |  | `Copy migration prompt, offered by the in-app banner for your coding agent` | [source](https://docs.langchain.com/langsmith/changelog#november-2-9-2026) |
+| Jan 31, 2027 | [LangChain: Python SDK list_runs() and read_run() methods deprecated](https://since.dev/calendar/langchain/python-sdk-list-runs-and-read-run-methods) |  |  | [source](https://docs.langchain.com/langsmith/changelog#october-26-november-2-2026) |
 | Jul 1, 2027 | [LangChain: v1 session endpoints for projects removed](https://since.dev/calendar/langchain/v1-session-endpoints-for-projects) |  | `v2 sessions API: POST /api/v2/sessions and PATCH /api/v2/sessions/{session_id}` | [source](https://docs.langchain.com/langsmith/changelog#november-9-16-2026) |
 
 ## Passed

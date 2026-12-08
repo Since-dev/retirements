@@ -1,6 +1,6 @@
 # Traefik retirement and end of life dates
 
-Every dated retirement, removal and end of life for Traefik that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`traefik.json`](traefik.json).
+Every dated retirement, removal and end of life for Traefik that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`traefik.json`](traefik.json).
 
 ## Coming up
 
@@ -10,7 +10,6 @@ No dates ahead are listed right now.
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Nov 23, 2026 | [Traefik 3.7: end of life 2026-11-23](https://since.dev/calendar/traefik/3.7) |  |  | [source](https://endoflife.date/traefik) |
 | Sep 7, 2026 | [Traefik 2.11: end of life 2026-09-07](https://since.dev/calendar/traefik/2.11) |  |  | [source](https://endoflife.date/traefik) |
 | Aug 16, 2026 | [Traefik 3.6: end of life 2026-08-16](https://since.dev/calendar/traefik/3.6) |  |  | [source](https://endoflife.date/traefik) |
 | Nov 7, 2025 | [Traefik 3.5: end of life 2025-11-07](https://since.dev/calendar/traefik/3.5) |  |  | [source](https://endoflife.date/traefik) |

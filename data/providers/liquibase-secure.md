@@ -1,6 +1,6 @@
 # Liquibase Secure retirement and end of life dates
 
-Every dated retirement, removal and end of life for Liquibase Secure that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`liquibase-secure.json`](liquibase-secure.json).
+Every dated retirement, removal and end of life for Liquibase Secure that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`liquibase-secure.json`](liquibase-secure.json).
 
 ## Coming up
 

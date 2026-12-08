@@ -1,6 +1,6 @@
 # OpenAI retirement and end of life dates
 
-Every dated retirement, removal and end of life for OpenAI that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`openai.json`](openai.json).
+Every dated retirement, removal and end of life for OpenAI that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`openai.json`](openai.json).
 
 ## Coming up
 
@@ -184,7 +184,7 @@ Every dated retirement, removal and end of life for OpenAI that [Since.dev](http
 | Oct 23, 2026 | [gpt-image-1 on OpenAI API: retirement 2026-10-23](https://since.dev/calendar/openai/gpt-image-1) |  | `gpt-image-2.5-sunburst or gpt-image-2.5-flare` | [source](https://developers.openai.com/api/docs/deprecations) |
 | Oct 23, 2026 | [o1-2024-12-17 on OpenAI API: retirement 2026-10-23](https://since.dev/calendar/openai/o1-2024-12-17) |  | `gpt-5.6-sol` | [source](https://developers.openai.com/api/docs/deprecations) |
 | Oct 23, 2026 | [o4-mini on OpenAI API: retirement 2026-10-23](https://since.dev/calendar/openai/o4-mini) |  | `gpt-5.6-terra` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Oct 21, 2026 | [gpt-oss-20b-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/openai/gpt-oss-20b-maas/vertex) | Vertex AI | `Self-deploy GPT OSS on Model Garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
+| Oct 21, 2026 | [gpt-oss-20b-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/openai/gpt-oss-20b-maas/vertex) | Vertex AI | `Self-deploy GPT OSS in the model garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
 | Oct 15, 2026 | [sora-2-2025-12-08 on Microsoft Foundry: retirement 2026-10-15](https://since.dev/calendar/openai/sora-2-2025-12-08/azure) | Microsoft Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | Oct 1, 2026 | [gpt-5.4-cyber on OpenAI API: retirement 2026-10-01](https://since.dev/calendar/openai/gpt-5.4-cyber) |  | `The most capable cyber model available to you.` | [source](https://developers.openai.com/api/docs/deprecations) |
 | Sep 28, 2026 | [babbage-002 on OpenAI API: retirement 2026-09-28](https://since.dev/calendar/openai/babbage-002) |  | `gpt-5.6-terra` | [source](https://developers.openai.com/api/docs/deprecations) |

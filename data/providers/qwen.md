@@ -1,6 +1,6 @@
 # Qwen retirement and end of life dates
 
-Every dated retirement, removal and end of life for Qwen that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`qwen.json`](qwen.json).
+Every dated retirement, removal and end of life for Qwen that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`qwen.json`](qwen.json).
 
 ## Coming up
 
@@ -15,7 +15,7 @@ Every dated retirement, removal and end of life for Qwen that [Since.dev](https:
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Oct 21, 2026 | [qwen3-next-80b-a3b-thinking-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/qwen/qwen3-next-80b-a3b-thinking-maas/vertex) | Vertex AI | `Self-deploy Qwen3 Next on Model Garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
-| Oct 21, 2026 | [qwen3-next-80b-a3b-instruct-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/qwen/qwen3-next-80b-a3b-instruct-maas/vertex) | Vertex AI | `Self-deploy Qwen3 Next on Model Garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
-| Oct 21, 2026 | [qwen3-coder-480b-a35b-instruct-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/qwen/qwen3-coder-480b-a35b-instruct-maas/vertex) | Vertex AI | `Self-deploy Qwen3 Coder on Model Garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
-| Oct 21, 2026 | [qwen3-235b-a22b-instruct-2507-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/qwen/qwen3-235b-a22b-instruct-2507-maas/vertex) | Vertex AI | `Self-deploy Qwen3 on Model Garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
+| Oct 21, 2026 | [qwen3-next-80b-a3b-thinking-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/qwen/qwen3-next-80b-a3b-thinking-maas/vertex) | Vertex AI | `Self-deploy Qwen3 Next in the model garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
+| Oct 21, 2026 | [qwen3-next-80b-a3b-instruct-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/qwen/qwen3-next-80b-a3b-instruct-maas/vertex) | Vertex AI | `Self-deploy Qwen3 Next in the model garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
+| Oct 21, 2026 | [qwen3-coder-480b-a35b-instruct-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/qwen/qwen3-coder-480b-a35b-instruct-maas/vertex) | Vertex AI | `Self-deploy Qwen3 Coder in the model garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
+| Oct 21, 2026 | [qwen3-235b-a22b-instruct-2507-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/qwen/qwen3-235b-a22b-instruct-2507-maas/vertex) | Vertex AI | `Self-deploy Qwen3 in the model garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |

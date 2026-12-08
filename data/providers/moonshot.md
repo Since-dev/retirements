@@ -1,6 +1,6 @@
 # MoonshotAI retirement and end of life dates
 
-Every dated retirement, removal and end of life for MoonshotAI that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`moonshot.json`](moonshot.json).
+Every dated retirement, removal and end of life for MoonshotAI that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`moonshot.json`](moonshot.json).
 
 ## Coming up
 
@@ -17,4 +17,4 @@ Every dated retirement, removal and end of life for MoonshotAI that [Since.dev](
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Oct 21, 2026 | [kimi-k2-thinking-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/moonshot/kimi-k2-thinking-maas/vertex) | Vertex AI | `Self-deploy Kimi K2 on Model Garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
+| Oct 21, 2026 | [kimi-k2-thinking-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/moonshot/kimi-k2-thinking-maas/vertex) | Vertex AI | `Self-deploy Kimi K2 in the model garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |

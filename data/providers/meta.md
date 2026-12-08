@@ -1,6 +1,6 @@
 # Meta retirement and end of life dates
 
-Every dated retirement, removal and end of life for Meta that [Since.dev](https://since.dev) tracks, as of Dec 7, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`meta.json`](meta.json).
+Every dated retirement, removal and end of life for Meta that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`meta.json`](meta.json).
 
 ## Coming up
 
@@ -21,7 +21,7 @@ Every dated retirement, removal and end of life for Meta that [Since.dev](https:
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Oct 21, 2026 | [llama-3.3-70b-instruct-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/meta/llama-3.3-70b-instruct-maas/vertex) | Vertex AI | `Self-deploy Llama 3.3 on Model Garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
+| Oct 21, 2026 | [llama-3.3-70b-instruct-maas on Vertex AI: retirement 2026-10-21](https://since.dev/calendar/meta/llama-3.3-70b-instruct-maas/vertex) | Vertex AI | `Self-deploy Llama 3.3 in the model garden` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models) |
 | Jul 7, 2026 | [meta.llama3-1-405b-instruct-v1:0 on Amazon Bedrock: retirement 2026-07-07 in us-east-2 and us-west-2](https://since.dev/calendar/meta/meta.llama3-1-405b-instruct-v1-0/bedrock) | Amazon Bedrock |  | [source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html) |
 | Jul 7, 2026 | [meta.llama3-2-3b-instruct-v1:0 on Amazon Bedrock: retirement 2026-07-07 in 6 regions](https://since.dev/calendar/meta/meta.llama3-2-3b-instruct-v1-0/bedrock) | Amazon Bedrock |  | [source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html) |
 | Jul 7, 2026 | [meta.llama3-2-90b-instruct-v1:0 on Amazon Bedrock: retirement 2026-07-07 in us-east-1, us-east-2 and us-west-2](https://since.dev/calendar/meta/meta.llama3-2-90b-instruct-v1-0/bedrock) | Amazon Bedrock |  | [source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html) |
