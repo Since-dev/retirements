@@ -1,6 +1,6 @@
 # Apache Camel retirement and end of life dates
 
-Every dated retirement, removal and end of life for Apache Camel that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`apache-camel.json`](apache-camel.json).
+Every dated retirement, removal and end of life for Apache Camel that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`apache-camel.json`](apache-camel.json).
 
 ## Coming up
 
@@ -13,6 +13,7 @@ Every dated retirement, removal and end of life for Apache Camel that [Since.dev
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 2, 2026 | [Apache Camel 4.23: end of life 2026-12-02](https://since.dev/calendar/apache-camel/4.23) |  |  | [source](https://endoflife.date/apache-camel) |
 | Aug 11, 2026 | [Apache Camel 4.21: end of life 2026-08-11](https://since.dev/calendar/apache-camel/4.21) |  |  | [source](https://endoflife.date/apache-camel) |
 | Aug 11, 2026 | [Apache Camel 4.14 (LTS): end of life 2026-08-11](https://since.dev/calendar/apache-camel/4.14) |  |  | [source](https://endoflife.date/apache-camel) |
 | Jun 26, 2026 | [Apache Camel 4.20: end of life 2026-06-26](https://since.dev/calendar/apache-camel/4.20) |  |  | [source](https://endoflife.date/apache-camel) |

@@ -1,6 +1,6 @@
 # Kiali retirement and end of life dates
 
-Every dated retirement, removal and end of life for Kiali that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`kiali.json`](kiali.json).
+Every dated retirement, removal and end of life for Kiali that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`kiali.json`](kiali.json).
 
 ## Coming up
 

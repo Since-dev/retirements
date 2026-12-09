@@ -1,6 +1,6 @@
 # HAProxy retirement and end of life dates
 
-Every dated retirement, removal and end of life for HAProxy that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`haproxy.json`](haproxy.json).
+Every dated retirement, removal and end of life for HAProxy that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`haproxy.json`](haproxy.json).
 
 ## Coming up
 
@@ -8,6 +8,7 @@ Every dated retirement, removal and end of life for HAProxy that [Since.dev](htt
 | --- | --- | --- | --- | --- |
 | Jan 1, 2027 | [HAProxy 3.3: end of life 2027-01-01](https://since.dev/calendar/haproxy/3.3) |  |  | [source](https://endoflife.date/haproxy) |
 | Apr 1, 2027 | [HAProxy 2.6 (LTS): end of life 2027-04-01](https://since.dev/calendar/haproxy/2.6) |  |  | [source](https://endoflife.date/haproxy) |
+| Jan 1, 2028 | [HAProxy 3.5: end of life 2028-01-01](https://since.dev/calendar/haproxy/3.5) |  |  | [source](https://endoflife.date/haproxy) |
 | Apr 1, 2028 | [HAProxy 2.8 (LTS): end of life 2028-04-01](https://since.dev/calendar/haproxy/2.8) |  |  | [source](https://endoflife.date/haproxy) |
 | Apr 1, 2029 | [HAProxy 3.0 (LTS): end of life 2029-04-01](https://since.dev/calendar/haproxy/3.0) |  |  | [source](https://endoflife.date/haproxy) |
 | Apr 1, 2030 | [HAProxy 3.2 (LTS): end of life 2030-04-01](https://since.dev/calendar/haproxy/3.2) |  |  | [source](https://endoflife.date/haproxy) |

@@ -9,7 +9,7 @@ Free, with no key and no account:
 - RSS feed: `https://api.since.dev/v1/calendar.rss?kind=model`
 - The files in [`data/`](data), under CC BY 4.0
 
-As of Dec 8, 2026: 9,205 dates across 533 providers, 616 for AI models, 85 for provider APIs and 8,504 for runtimes and other software.
+As of Dec 9, 2026: 9,216 dates across 534 providers, 617 for AI models, 84 for provider APIs and 8,515 for runtimes and other software.
 
 A model often retires on different dates on different platforms (the provider's own API, Azure, Amazon Bedrock, Google Vertex AI), so each platform's date is its own entry.
 
@@ -17,7 +17,6 @@ A model often retires on different dates on different platforms (the provider's 
 
 | Date | What | Replacement |
 | --- | --- | --- |
-| Dec 8, 2026 | [gpt-chat-latest-2026-05-28 on Microsoft Foundry: retirement 2026-12-08](https://since.dev/calendar/openai/gpt-chat-latest-2026-05-28/azure) |  |
 | Dec 9, 2026 | [mistral-medium-2505 on Microsoft Foundry: retirement 2026-12-09](https://since.dev/calendar/mistral/mistral-medium-2505/azure) | `mistral-medium-3-5` |
 | Dec 9, 2026 | [Ministral-3B on Microsoft Foundry: retirement 2026-12-09](https://since.dev/calendar/mistral/ministral-3b/azure) | `ministral-ministral-4b-instruct` |
 | Dec 11, 2026 | [gpt-5-2025-08-07 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-2025-08-07) | `gpt-6.2-sol` |
@@ -36,6 +35,7 @@ A model often retires on different dates on different platforms (the provider's 
 | Dec 15, 2026 | [self-serve fine-tuning is removed on 2026-12-15](https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning) |  |
 | Dec 15, 2026 | [self-serve fine-tuning jobs is removed on 2026-12-15](https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning-jobs) |  |
 | Dec 15, 2026 | [whisper on Microsoft Foundry: retirement 2026-12-15](https://since.dev/calendar/openai/whisper/azure) |  |
+| Dec 15, 2026 | [lyria-realtime-exp on Gemini API: retirement no sooner than 2026-12-15](https://since.dev/calendar/google/lyria-realtime-exp/gemini) | `None and [lyria-3-clip-preview].)` |
 | Dec 15, 2026 | [gemini-4-argon on Gemini API: requests routed to gemini-4-carbon from 2026-12-15](https://since.dev/calendar/google/gemini-4-argon/gemini) | `gemini-4-carbon` |
 | Dec 15, 2026 | [tts-hd on Microsoft Foundry: retirement 2026-12-15](https://since.dev/calendar/openai/tts-hd/azure) |  |
 | Dec 15, 2026 | [Self-serve fine-tuning job creation is removed on 2026-12-15](https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning-job-creation) | `See the fine-tuning timeline.` |
@@ -73,7 +73,7 @@ Each JSON file is an array with one entry per line.
 - For any public GitHub repository, a scan shows which of these dates its code hits: [since.dev/scan](https://since.dev/scan)
 
 ```sh
-curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-12-08") | {modelId, date, replacement}'
+curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-12-09") | {modelId, date, replacement}'
 ```
 
 ## License

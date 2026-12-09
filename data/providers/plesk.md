@@ -1,18 +1,18 @@
 # Plesk retirement and end of life dates
 
-Every dated retirement, removal and end of life for Plesk that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`plesk.json`](plesk.json).
+Every dated retirement, removal and end of life for Plesk that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`plesk.json`](plesk.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 8, 2026 | [Plesk 18.0.81: end of life 2026-12-08](https://since.dev/calendar/plesk/18.0.81) |  |  | [source](https://endoflife.date/plesk) |
 | Jan 19, 2027 | [Plesk 18.0.82: end of life 2027-01-19](https://since.dev/calendar/plesk/18.0.82) |  |  | [source](https://endoflife.date/plesk) |
 
 ## Passed
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 8, 2026 | [Plesk 18.0.81: end of life 2026-12-08](https://since.dev/calendar/plesk/18.0.81) |  |  | [source](https://endoflife.date/plesk) |
 | Oct 27, 2026 | [Plesk 18.0.80: end of life 2026-10-27](https://since.dev/calendar/plesk/18.0.80) |  |  | [source](https://endoflife.date/plesk) |
 | Sep 23, 2026 | [Plesk 18.0.79: end of life 2026-09-23](https://since.dev/calendar/plesk/18.0.79) |  |  | [source](https://endoflife.date/plesk) |
 | Aug 4, 2026 | [Plesk 18.0.78: end of life 2026-08-04](https://since.dev/calendar/plesk/18.0.78) |  |  | [source](https://endoflife.date/plesk) |

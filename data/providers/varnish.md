@@ -1,6 +1,6 @@
 # Varnish retirement and end of life dates
 
-Every dated retirement, removal and end of life for Varnish that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`varnish.json`](varnish.json).
+Every dated retirement, removal and end of life for Varnish that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`varnish.json`](varnish.json).
 
 ## Coming up
 

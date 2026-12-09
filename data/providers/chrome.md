@@ -1,17 +1,18 @@
 # Google Chrome retirement and end of life dates
 
-Every dated retirement, removal and end of life for Google Chrome that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`chrome.json`](chrome.json).
+Every dated retirement, removal and end of life for Google Chrome that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`chrome.json`](chrome.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 8, 2026 | [Google Chrome 158: end of life 2026-12-08](https://since.dev/calendar/chrome/158) |  |  | [source](https://endoflife.date/chrome) |
+| Jan 5, 2027 | [Google Chrome 159: end of life 2027-01-05](https://since.dev/calendar/chrome/159) |  |  | [source](https://endoflife.date/chrome) |
 
 ## Passed
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 8, 2026 | [Google Chrome 158: end of life 2026-12-08](https://since.dev/calendar/chrome/158) |  |  | [source](https://endoflife.date/chrome) |
 | Nov 17, 2026 | [Google Chrome 157: end of life 2026-11-17](https://since.dev/calendar/chrome/157) |  |  | [source](https://endoflife.date/chrome) |
 | Nov 3, 2026 | [Google Chrome 156: end of life 2026-11-03](https://since.dev/calendar/chrome/156) |  |  | [source](https://endoflife.date/chrome) |
 | Oct 20, 2026 | [Google Chrome 155: end of life 2026-10-20](https://since.dev/calendar/chrome/155) |  |  | [source](https://endoflife.date/chrome) |

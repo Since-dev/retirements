@@ -1,6 +1,6 @@
 # Centreon retirement and end of life dates
 
-Every dated retirement, removal and end of life for Centreon that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`centreon.json`](centreon.json).
+Every dated retirement, removal and end of life for Centreon that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`centreon.json`](centreon.json).
 
 ## Coming up
 
@@ -8,7 +8,7 @@ Every dated retirement, removal and end of life for Centreon that [Since.dev](ht
 | --- | --- | --- | --- | --- |
 | Apr 30, 2027 | [Centreon 25.10: end of life 2027-04-30](https://since.dev/calendar/centreon/25.10) |  |  | [source](https://endoflife.date/centreon) |
 | Oct 31, 2027 | [Centreon 24.10: end of life 2027-10-31](https://since.dev/calendar/centreon/24.10) |  |  | [source](https://endoflife.date/centreon) |
-| Apr 30, 2029 | [Centreon 26.10: end of life 2029-04-30](https://since.dev/calendar/centreon/26.10) |  |  | [source](https://endoflife.date/centreon) |
+| Oct 31, 2029 | [Centreon 26.10: end of life 2029-10-31](https://since.dev/calendar/centreon/26.10) |  |  | [source](https://endoflife.date/centreon) |
 
 ## Passed
 

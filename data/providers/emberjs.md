@@ -1,18 +1,18 @@
 # Ember retirement and end of life dates
 
-Every dated retirement, removal and end of life for Ember that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`emberjs.json`](emberjs.json).
+Every dated retirement, removal and end of life for Ember that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`emberjs.json`](emberjs.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 8, 2026 | [Ember 6.8 (LTS): end of life 2026-12-08](https://since.dev/calendar/emberjs/6.8) |  |  | [source](https://endoflife.date/emberjs) |
 | May 25, 2027 | [Ember 6.12 (LTS): end of life 2027-05-25](https://since.dev/calendar/emberjs/6.12) |  |  | [source](https://endoflife.date/emberjs) |
 
 ## Passed
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 8, 2026 | [Ember 6.8 (LTS): end of life 2026-12-08](https://since.dev/calendar/emberjs/6.8) |  |  | [source](https://endoflife.date/emberjs) |
 | Oct 5, 2026 | [Ember 7.2: end of life 2026-10-05](https://since.dev/calendar/emberjs/7.2) |  |  | [source](https://endoflife.date/emberjs) |
 | Sep 8, 2026 | [Ember 7.1: end of life 2026-09-08](https://since.dev/calendar/emberjs/7.1) |  |  | [source](https://endoflife.date/emberjs) |
 | Jul 26, 2026 | [Ember 7.0: end of life 2026-07-26](https://since.dev/calendar/emberjs/7.0) |  |  | [source](https://endoflife.date/emberjs) |

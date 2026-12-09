@@ -1,6 +1,6 @@
 # Samsung Mobile retirement and end of life dates
 
-Every dated retirement, removal and end of life for Samsung Mobile that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`samsung-mobile.json`](samsung-mobile.json).
+Every dated retirement, removal and end of life for Samsung Mobile that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`samsung-mobile.json`](samsung-mobile.json).
 
 ## Coming up
 
@@ -103,8 +103,9 @@ Every dated retirement, removal and end of life for Samsung Mobile that [Since.d
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 8, 2026 | [Samsung Galaxy A04e: end of life 2026-12-08](https://since.dev/calendar/samsung-mobile/galaxy-a04e) |  |  | [source](https://endoflife.date/samsung-mobile) |
+| Dec 8, 2026 | [Samsung Galaxy M04: end of life 2026-12-08](https://since.dev/calendar/samsung-mobile/galaxy-m04) |  |  | [source](https://endoflife.date/samsung-mobile) |
 | Dec 2, 2026 | [Samsung Galaxy A04: end of life 2026-12-02](https://since.dev/calendar/samsung-mobile/galaxy-a04) |  |  | [source](https://endoflife.date/samsung-mobile) |
-| Nov 3, 2026 | [Samsung Mobile galaxy-a04e: end of life 2026-11-03](https://since.dev/calendar/samsung-mobile/galaxy-a04e) |  |  | [source](https://endoflife.date/samsung-mobile) |
 | Oct 6, 2026 | [Samsung Galaxy A23 5G: end of life 2026-10-06](https://since.dev/calendar/samsung-mobile/galaxy-a23-5g) |  |  | [source](https://endoflife.date/samsung-mobile) |
 | Oct 6, 2026 | [Samsung Galaxy A04s: end of life 2026-10-06](https://since.dev/calendar/samsung-mobile/galaxy-a04s) |  |  | [source](https://endoflife.date/samsung-mobile) |
 | Sep 8, 2026 | [Samsung Galaxy Z Fold3 5G: end of life 2026-09-08](https://since.dev/calendar/samsung-mobile/galaxy-z-fold3-5g) |  |  | [source](https://endoflife.date/samsung-mobile) |

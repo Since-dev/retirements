@@ -1,18 +1,19 @@
 # Firefox retirement and end of life dates
 
-Every dated retirement, removal and end of life for Firefox that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`firefox.json`](firefox.json).
+Every dated retirement, removal and end of life for Firefox that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`firefox.json`](firefox.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 8, 2026 | [Firefox 161: end of life 2026-12-08](https://since.dev/calendar/firefox/161) |  |  | [source](https://endoflife.date/firefox) |
+| Jan 12, 2027 | [Firefox 162: end of life 2027-01-12](https://since.dev/calendar/firefox/162) |  |  | [source](https://endoflife.date/firefox) |
 | Mar 31, 2027 | [Firefox 115 (ESR): end of life 2027-03-31](https://since.dev/calendar/firefox/115) |  |  | [source](https://endoflife.date/firefox) |
 
 ## Passed
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 8, 2026 | [Firefox 161: end of life 2026-12-08](https://since.dev/calendar/firefox/161) |  |  | [source](https://endoflife.date/firefox) |
 | Nov 24, 2026 | [Firefox 160: end of life 2026-11-24](https://since.dev/calendar/firefox/160) |  |  | [source](https://endoflife.date/firefox) |
 | Nov 10, 2026 | [Firefox 159: end of life 2026-11-10](https://since.dev/calendar/firefox/159) |  |  | [source](https://endoflife.date/firefox) |
 | Oct 27, 2026 | [Firefox 158: end of life 2026-10-27](https://since.dev/calendar/firefox/158) |  |  | [source](https://endoflife.date/firefox) |

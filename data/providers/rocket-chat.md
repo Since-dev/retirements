@@ -1,16 +1,17 @@
 # Rocket.Chat retirement and end of life dates
 
-Every dated retirement, removal and end of life for Rocket.Chat that [Since.dev](https://since.dev) tracks, as of Dec 8, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`rocket-chat.json`](rocket-chat.json).
+Every dated retirement, removal and end of life for Rocket.Chat that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`rocket-chat.json`](rocket-chat.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Jan 31, 2027 | [Rocket.Chat 8.7: end of life 2027-01-31](https://since.dev/calendar/rocket-chat/8.7) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Jan 31, 2027 | [Rocket.Chat 8.6: end of life 2027-01-31](https://since.dev/calendar/rocket-chat/8.6) |  |  | [source](https://endoflife.date/rocket-chat) |
-| Mar 1, 2027 | [Rocket.Chat 8.8: end of life 2027-03-01](https://since.dev/calendar/rocket-chat/8.8) |  |  | [source](https://endoflife.date/rocket-chat) |
+| Feb 28, 2027 | [Rocket.Chat 8.7: end of life 2027-02-28](https://since.dev/calendar/rocket-chat/8.7) |  |  | [source](https://endoflife.date/rocket-chat) |
+| Mar 31, 2027 | [Rocket.Chat 8.8: end of life 2027-03-31](https://since.dev/calendar/rocket-chat/8.8) |  |  | [source](https://endoflife.date/rocket-chat) |
 | May 31, 2027 | [Rocket.Chat 9.0: end of life 2027-05-31](https://since.dev/calendar/rocket-chat/9.0) |  |  | [source](https://endoflife.date/rocket-chat) |
-| Jul 31, 2027 | [Rocket.Chat 8.5 (LTS): end of life 2027-07-31](https://since.dev/calendar/rocket-chat/8.5) |  |  | [source](https://endoflife.date/rocket-chat) |
+| Jun 30, 2027 | [Rocket.Chat 8.5 (LTS): end of life 2027-06-30](https://since.dev/calendar/rocket-chat/8.5) |  |  | [source](https://endoflife.date/rocket-chat) |
+| Jun 30, 2027 | [Rocket.Chat 9.1: end of life 2027-06-30](https://since.dev/calendar/rocket-chat/9.1) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Oct 31, 2027 | [Rocket.Chat 8.9 (LTS): end of life 2027-10-31](https://since.dev/calendar/rocket-chat/8.9) |  |  | [source](https://endoflife.date/rocket-chat) |
 
 ## Passed
@@ -19,24 +20,24 @@ Every dated retirement, removal and end of life for Rocket.Chat that [Since.dev]
 | --- | --- | --- | --- | --- |
 | Oct 31, 2026 | [Rocket.Chat 8.4: end of life 2026-10-31](https://since.dev/calendar/rocket-chat/8.4) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Oct 31, 2026 | [Rocket.Chat 8.3: end of life 2026-10-31](https://since.dev/calendar/rocket-chat/8.3) |  |  | [source](https://endoflife.date/rocket-chat) |
+| Sep 30, 2026 | [Rocket.Chat 7.10 (LTS): end of life 2026-09-30](https://since.dev/calendar/rocket-chat/7.10) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Sep 30, 2026 | [Rocket.Chat 8.2: end of life 2026-09-30](https://since.dev/calendar/rocket-chat/8.2) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Aug 31, 2026 | [Rocket.Chat 8.1: end of life 2026-08-31](https://since.dev/calendar/rocket-chat/8.1) |  |  | [source](https://endoflife.date/rocket-chat) |
-| Jul 11, 2026 | [Rocket.Chat 8.0: end of life 2026-07-11](https://since.dev/calendar/rocket-chat/8.0) |  |  | [source](https://endoflife.date/rocket-chat) |
-| Jul 10, 2026 | [Rocket.Chat 7.10 (LTS): end of life 2026-07-10](https://since.dev/calendar/rocket-chat/7.10) |  |  | [source](https://endoflife.date/rocket-chat) |
-| Jun 15, 2026 | [Rocket.Chat 7.13: end of life 2026-06-15](https://since.dev/calendar/rocket-chat/7.13) |  |  | [source](https://endoflife.date/rocket-chat) |
+| Jul 31, 2026 | [Rocket.Chat 8.0: end of life 2026-07-31](https://since.dev/calendar/rocket-chat/8.0) |  |  | [source](https://endoflife.date/rocket-chat) |
+| Jun 30, 2026 | [Rocket.Chat 7.13: end of life 2026-06-30](https://since.dev/calendar/rocket-chat/7.13) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Apr 30, 2026 | [Rocket.Chat 7.12: end of life 2026-04-30](https://since.dev/calendar/rocket-chat/7.12) |  |  | [source](https://endoflife.date/rocket-chat) |
-| Apr 13, 2026 | [Rocket.Chat 7.11: end of life 2026-04-13](https://since.dev/calendar/rocket-chat/7.11) |  |  | [source](https://endoflife.date/rocket-chat) |
+| Apr 30, 2026 | [Rocket.Chat 7.11: end of life 2026-04-30](https://since.dev/calendar/rocket-chat/7.11) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Jan 31, 2026 | [Rocket.Chat 7.9: end of life 2026-01-31](https://since.dev/calendar/rocket-chat/7.9) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Jan 31, 2026 | [Rocket.Chat 7.8: end of life 2026-01-31](https://since.dev/calendar/rocket-chat/7.8) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Nov 30, 2025 | [Rocket.Chat 7.7: end of life 2025-11-30](https://since.dev/calendar/rocket-chat/7.7) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Nov 30, 2025 | [Rocket.Chat 7.6: end of life 2025-11-30](https://since.dev/calendar/rocket-chat/7.6) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Oct 31, 2025 | [Rocket.Chat 7.5: end of life 2025-10-31](https://since.dev/calendar/rocket-chat/7.5) |  |  | [source](https://endoflife.date/rocket-chat) |
-| Sep 23, 2025 | [Rocket.Chat 7.4: end of life 2025-09-23](https://since.dev/calendar/rocket-chat/7.4) |  |  | [source](https://endoflife.date/rocket-chat) |
+| Sep 30, 2025 | [Rocket.Chat 7.4: end of life 2025-09-30](https://since.dev/calendar/rocket-chat/7.4) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Jul 31, 2025 | [Rocket.Chat 7.3: end of life 2025-07-31](https://since.dev/calendar/rocket-chat/7.3) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Jul 31, 2025 | [Rocket.Chat 7.2: end of life 2025-07-31](https://since.dev/calendar/rocket-chat/7.2) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Jun 30, 2025 | [Rocket.Chat 7.1: end of life 2025-06-30](https://since.dev/calendar/rocket-chat/7.1) |  |  | [source](https://endoflife.date/rocket-chat) |
+| May 31, 2025 | [Rocket.Chat 7.0: end of life 2025-05-31](https://since.dev/calendar/rocket-chat/7.0) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Apr 30, 2025 | [Rocket.Chat 6.13: end of life 2025-04-30](https://since.dev/calendar/rocket-chat/6.13) |  |  | [source](https://endoflife.date/rocket-chat) |
-| Apr 30, 2025 | [Rocket.Chat 7.0: end of life 2025-04-30](https://since.dev/calendar/rocket-chat/7.0) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Mar 31, 2025 | [Rocket.Chat 6.12: end of life 2025-03-31](https://since.dev/calendar/rocket-chat/6.12) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Feb 28, 2025 | [Rocket.Chat 6.11: end of life 2025-02-28](https://since.dev/calendar/rocket-chat/6.11) |  |  | [source](https://endoflife.date/rocket-chat) |
 | Jan 31, 2025 | [Rocket.Chat 6.10: end of life 2025-01-31](https://since.dev/calendar/rocket-chat/6.10) |  |  | [source](https://endoflife.date/rocket-chat) |
