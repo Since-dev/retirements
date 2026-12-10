@@ -1,13 +1,13 @@
 # Google retirement and end of life dates
 
-Every dated retirement, removal and end of life for Google that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`google.json`](google.json).
+Every dated retirement, removal and end of life for Google that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`google.json`](google.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
 | Dec 13, 2026 | [gemini-live-2.5-flash-native-audio on Vertex AI: retirement no sooner than 2026-12-13](https://since.dev/calendar/google/gemini-live-2.5-flash-native-audio/vertex) | Vertex AI | `gemini-3.8-live` | [source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions) |
-| Dec 15, 2026 | [lyria-realtime-exp on Gemini API: retirement no sooner than 2026-12-15](https://since.dev/calendar/google/lyria-realtime-exp/gemini) | Gemini API | `None and [lyria-3-clip-preview].)` | [source](https://aistudio.google.com/docs/deprecations) |
+| Dec 15, 2026 | [lyria-realtime-exp on Gemini API: retirement no sooner than 2026-12-15](https://since.dev/calendar/google/lyria-realtime-exp/gemini) | Gemini API |  | [source](https://aistudio.google.com/docs/deprecations) |
 | Dec 15, 2026 | [gemini-4-argon on Gemini API: requests routed to gemini-4-carbon from 2026-12-15](https://since.dev/calendar/google/gemini-4-argon/gemini) | Gemini API | `gemini-4-carbon` | [source](https://aistudio.google.com/docs/deprecations) |
 | Dec 18, 2026 | [gemini-2.5-pro-preview-tts on Gemini API: retirement no sooner than 2026-12-18](https://since.dev/calendar/google/gemini-2.5-pro-preview-tts/gemini) | Gemini API | `gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts` | [source](https://ai.google.dev/gemini-api/docs/deprecations) |
 | Dec 18, 2026 | [gemini-2.5-flash-preview-tts on Gemini API: retirement no sooner than 2026-12-18](https://since.dev/calendar/google/gemini-2.5-flash-preview-tts/gemini) | Gemini API | `gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts` | [source](https://ai.google.dev/gemini-api/docs/deprecations) |

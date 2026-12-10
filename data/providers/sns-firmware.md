@@ -1,11 +1,12 @@
 # Stormshield Firmware retirement and end of life dates
 
-Every dated retirement, removal and end of life for Stormshield Firmware that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`sns-firmware.json`](sns-firmware.json).
+Every dated retirement, removal and end of life for Stormshield Firmware that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`sns-firmware.json`](sns-firmware.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Mar 8, 2027 | [Stormshield Firmware 5.0: end of life 2027-03-08](https://since.dev/calendar/sns-firmware/5.0) |  |  | [source](https://endoflife.date/sns-firmware) |
 | Mar 31, 2030 | [Stormshield Firmware 4.8 (LTSB): end of life 2030-03-31](https://since.dev/calendar/sns-firmware/4.8) |  |  | [source](https://endoflife.date/sns-firmware) |
 
 ## Passed

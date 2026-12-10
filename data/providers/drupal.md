@@ -1,19 +1,19 @@
 # Drupal retirement and end of life dates
 
-Every dated retirement, removal and end of life for Drupal that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`drupal.json`](drupal.json).
+Every dated retirement, removal and end of life for Drupal that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`drupal.json`](drupal.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 9, 2026 | [Drupal 10.6: end of life 2026-12-09](https://since.dev/calendar/drupal/10.6) |  |  | [source](https://endoflife.date/drupal) |
-| Dec 9, 2026 | [Drupal 11.3: end of life 2026-12-09](https://since.dev/calendar/drupal/11.3) |  |  | [source](https://endoflife.date/drupal) |
 | Apr 21, 2027 | [Drupal 11.4: end of life 2027-04-21](https://since.dev/calendar/drupal/11.4) |  |  | [source](https://endoflife.date/drupal) |
 
 ## Passed
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 9, 2026 | [Drupal 11.3: end of life 2026-12-09](https://since.dev/calendar/drupal/11.3) |  |  | [source](https://endoflife.date/drupal) |
+| Dec 9, 2026 | [Drupal 10.6: end of life 2026-12-09](https://since.dev/calendar/drupal/10.6) |  |  | [source](https://endoflife.date/drupal) |
 | Jul 1, 2026 | [Drupal 11.2: end of life 2026-07-01](https://since.dev/calendar/drupal/11.2) |  |  | [source](https://endoflife.date/drupal) |
 | Jul 1, 2026 | [Drupal 10.5: end of life 2026-07-01](https://since.dev/calendar/drupal/10.5) |  |  | [source](https://endoflife.date/drupal) |
 | Dec 17, 2025 | [Drupal 11.1: end of life 2025-12-17](https://since.dev/calendar/drupal/11.1) |  |  | [source](https://endoflife.date/drupal) |

@@ -1,12 +1,11 @@
 # NumPy retirement and end of life dates
 
-Every dated retirement, removal and end of life for NumPy that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`numpy.json`](numpy.json).
+Every dated retirement, removal and end of life for NumPy that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`numpy.json`](numpy.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 9, 2026 | [NumPy 2.2: end of life 2026-12-09](https://since.dev/calendar/numpy/2.2) |  |  | [source](https://endoflife.date/numpy) |
 | Jun 8, 2027 | [NumPy 2.3: end of life 2027-06-08](https://since.dev/calendar/numpy/2.3) |  |  | [source](https://endoflife.date/numpy) |
 | Dec 21, 2027 | [NumPy 2.4: end of life 2027-12-21](https://since.dev/calendar/numpy/2.4) |  |  | [source](https://endoflife.date/numpy) |
 | Jun 22, 2028 | [NumPy 2.5: end of life 2028-06-22](https://since.dev/calendar/numpy/2.5) |  |  | [source](https://endoflife.date/numpy) |
@@ -15,6 +14,7 @@ Every dated retirement, removal and end of life for NumPy that [Since.dev](https
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 9, 2026 | [NumPy 2.2: end of life 2026-12-09](https://since.dev/calendar/numpy/2.2) |  |  | [source](https://endoflife.date/numpy) |
 | Aug 19, 2026 | [NumPy 2.1: end of life 2026-08-19](https://since.dev/calendar/numpy/2.1) |  |  | [source](https://endoflife.date/numpy) |
 | Jun 17, 2026 | [NumPy 2.0: end of life 2026-06-17](https://since.dev/calendar/numpy/2.0) |  |  | [source](https://endoflife.date/numpy) |
 | Sep 17, 2025 | [NumPy 1.26: end of life 2025-09-17](https://since.dev/calendar/numpy/1.26) |  |  | [source](https://endoflife.date/numpy) |

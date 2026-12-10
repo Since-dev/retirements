@@ -1,13 +1,11 @@
 # Mistral AI retirement and end of life dates
 
-Every dated retirement, removal and end of life for Mistral AI that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`mistral.json`](mistral.json).
+Every dated retirement, removal and end of life for Mistral AI that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`mistral.json`](mistral.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 9, 2026 | [mistral-medium-2505 on Microsoft Foundry: retirement 2026-12-09](https://since.dev/calendar/mistral/mistral-medium-2505/azure) | Microsoft Foundry | `mistral-medium-3-5` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
-| Dec 9, 2026 | [Ministral-3B on Microsoft Foundry: retirement 2026-12-09](https://since.dev/calendar/mistral/ministral-3b/azure) | Microsoft Foundry | `ministral-ministral-4b-instruct` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | Feb 15, 2027 | [mistral-small-2503 on Microsoft Foundry: retirement 2027-02-15](https://since.dev/calendar/mistral/mistral-small-2503/azure) | Microsoft Foundry | `mistralai-mistral-small-4-119b-2603` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | Feb 15, 2027 | [Codestral-2501 on Microsoft Foundry: retirement 2027-02-15](https://since.dev/calendar/mistral/codestral-2501/azure) | Microsoft Foundry | `mistral-large-4-latest` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | Feb 15, 2027 | [mistral-document-ai-2512 on Microsoft Foundry: retirement 2027-02-15](https://since.dev/calendar/mistral/mistral-document-ai-2512/azure) | Microsoft Foundry | `mistral-ocr-4-0` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
@@ -28,6 +26,8 @@ Every dated retirement, removal and end of life for Mistral AI that [Since.dev](
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 9, 2026 | [Ministral-3B on Microsoft Foundry: retirement 2026-12-09](https://since.dev/calendar/mistral/ministral-3b/azure) | Microsoft Foundry | `ministral-ministral-4b-instruct` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
+| Dec 9, 2026 | [mistral-medium-2505 on Microsoft Foundry: retirement 2026-12-09](https://since.dev/calendar/mistral/mistral-medium-2505/azure) | Microsoft Foundry | `mistral-medium-3-5` | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | Sep 30, 2026 | [mistral-ocr-4-0 on Mistral API: retirement 2026-09-30](https://since.dev/calendar/mistral/mistral-ocr-4-0) |  | `OCR 4.1` | [source](https://docs.mistral.ai/models) |
 | Sep 30, 2026 | [labs-leanstral-1-5 on Mistral API: retirement 2026-09-30](https://since.dev/calendar/mistral/labs-leanstral-1-5) |  |  | [source](https://docs.mistral.ai/models) |
 | Aug 31, 2026 | [mistral-medium-2508 on Mistral API: retirement 2026-08-31](https://since.dev/calendar/mistral/mistral-medium-2508) |  | `Mistral Medium 3.5` | [source](https://docs.mistral.ai/models) |

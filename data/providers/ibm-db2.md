@@ -1,6 +1,6 @@
 # IBM Db2 retirement and end of life dates
 
-Every dated retirement, removal and end of life for IBM Db2 that [Since.dev](https://since.dev) tracks, as of Dec 9, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`ibm-db2.json`](ibm-db2.json).
+Every dated retirement, removal and end of life for IBM Db2 that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`ibm-db2.json`](ibm-db2.json).
 
 ## Coming up
 
