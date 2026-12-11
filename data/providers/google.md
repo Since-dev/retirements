@@ -1,6 +1,6 @@
 # Google retirement and end of life dates
 
-Every dated retirement, removal and end of life for Google that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`google.json`](google.json).
+Every dated retirement, removal and end of life for Google that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`google.json`](google.json).
 
 ## Coming up
 
@@ -31,7 +31,7 @@ Every dated retirement, removal and end of life for Google that [Since.dev](http
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 3, 2026 | [gemini-omni-1.1-flash on Gemini API: requests routed to gemini-omni-1.2-flash from 2026-12-03](https://since.dev/calendar/google/gemini-omni-1.1-flash/gemini) | Gemini API | `gemini-omni-1.2-flash` | [source](https://aistudio.google.com/docs/deprecations) |
+| Dec 10, 2026 | [gemini-omni-1.1-flash on Gemini API: requests routed to gemini-omni-1.2-flash from 2026-12-10](https://since.dev/calendar/google/gemini-omni-1.1-flash/gemini) | Gemini API | `gemini-omni-1.2-flash` | [source](https://aistudio.google.com/docs/deprecations) |
 | Dec 1, 2026 | [gemini-2.5-flash on Gemini API: requests routed to gemini-3.5-flash-lite from 2026-12-01](https://since.dev/calendar/google/gemini-2.5-flash/gemini) | Gemini API | `gemini-3.5-flash-lite` | [source](https://aistudio.google.com/docs/deprecations) |
 | Dec 1, 2026 | [gemini-2.5-pro on Gemini API: requests routed to gemini-3.8-flash from 2026-12-01](https://since.dev/calendar/google/gemini-2.5-pro/gemini) | Gemini API | `gemini-3.8-flash` | [source](https://aistudio.google.com/docs/deprecations) |
 | Nov 6, 2026 | [gemini-embedding-2-preview on Gemini API: requests routed to gemini-embedding-2 from 2026-11-06](https://since.dev/calendar/google/gemini-embedding-2-preview/gemini) | Gemini API | `gemini-embedding-2` | [source](https://aistudio.google.com/docs/deprecations) |

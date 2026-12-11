@@ -1,18 +1,18 @@
 # Confluence retirement and end of life dates
 
-Every dated retirement, removal and end of life for Confluence that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`confluence.json`](confluence.json).
+Every dated retirement, removal and end of life for Confluence that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`confluence.json`](confluence.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 10, 2026 | [Confluence 9.2 (LTS): end of life 2026-12-10](https://since.dev/calendar/confluence/9.2) |  |  | [source](https://endoflife.date/confluence) |
 | Feb 4, 2027 | [Confluence 9.3: end of life 2027-02-04](https://since.dev/calendar/confluence/9.3) |  |  | [source](https://endoflife.date/confluence) |
+| Mar 31, 2027 | [Confluence 9.2 (LTS): end of life 2027-03-31](https://since.dev/calendar/confluence/9.2) |  |  | [source](https://endoflife.date/confluence) |
 | Apr 1, 2027 | [Confluence 9.4: end of life 2027-04-01](https://since.dev/calendar/confluence/9.4) |  |  | [source](https://endoflife.date/confluence) |
 | Jun 4, 2027 | [Confluence 9.5: end of life 2027-06-04](https://since.dev/calendar/confluence/9.5) |  |  | [source](https://endoflife.date/confluence) |
 | Aug 5, 2027 | [Confluence 10.0: end of life 2027-08-05](https://since.dev/calendar/confluence/10.0) |  |  | [source](https://endoflife.date/confluence) |
 | Oct 7, 2027 | [Confluence 10.1: end of life 2027-10-07](https://since.dev/calendar/confluence/10.1) |  |  | [source](https://endoflife.date/confluence) |
-| Dec 2, 2027 | [Confluence 10.2 (LTS): end of life 2027-12-02](https://since.dev/calendar/confluence/10.2) |  |  | [source](https://endoflife.date/confluence) |
+| Mar 31, 2028 | [Confluence 10.2 (LTS): end of life 2028-03-31](https://since.dev/calendar/confluence/10.2) |  |  | [source](https://endoflife.date/confluence) |
 | Oct 8, 2028 | [Confluence 11.0: end of life 2028-10-08](https://since.dev/calendar/confluence/11.0) |  |  | [source](https://endoflife.date/confluence) |
 
 ## Passed

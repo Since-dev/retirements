@@ -1,12 +1,11 @@
 # Shopify retirement and end of life dates
 
-Every dated retirement, removal and end of life for Shopify that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`shopify.json`](shopify.json).
+Every dated retirement, removal and end of life for Shopify that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`shopify.json`](shopify.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 10, 2026 | [Shopify: Protected customer data access for new custom apps (behavior change)](https://since.dev/calendar/shopify/protected-customer-data-access-for-new-custom-apps) |  | `Enable access levels and fields for your app in the Dev Dashboard under Settings > Access requests > Protected customer data access > Manage.` | [source](https://shopify.dev/changelog/new-custom-apps-must-enable-access-to-protected-customer-data) |
 | Jan 1, 2027 | [Shopify: IP allowlist required for custom apps installed outside organization (configuration change)](https://since.dev/calendar/shopify/ip-allowlist-required-for-custom-apps-installed-outside-organization) |  | `Turn on an IP allowlist` | [source](https://shopify.dev/changelog/app-security-updates-thank-you-plus-what-s-required-next) |
 | Jan 1, 2027 | [Shopify: Public apps without network access declarations in the App Store removed](https://since.dev/calendar/shopify/public-apps-without-network-access-declarations-in-the-app-store) |  | `Declare allowed_sources in the network_access section of shopify.app.toml` | [source](https://shopify.dev/changelog/network-access-declarations-are-now-required-for-apps-that-run-on-the-online-store) |
 | Jan 1, 2027 | [Shopify: Non-expiring offline access tokens for public apps deprecated](https://since.dev/calendar/shopify/non-expiring-offline-access-tokens-for-public-apps) |  | `Expiring offline access tokens with automatic rotation, exchanged through code from existing tokens` | [source](https://shopify.dev/changelog/expiring-offline-access-tokens-required-for-all-public-apps-as-of-january-1-2027) |
@@ -29,6 +28,7 @@ Every dated retirement, removal and end of life for Shopify that [Since.dev](htt
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 10, 2026 | [Shopify: Protected customer data access for new custom apps (behavior change)](https://since.dev/calendar/shopify/protected-customer-data-access-for-new-custom-apps) |  | `Enable access levels and fields for your app in the Dev Dashboard under Settings > Access requests > Protected customer data access > Manage.` | [source](https://shopify.dev/changelog/new-custom-apps-must-enable-access-to-protected-customer-data) |
 | Dec 8, 2026 | [Shopify: Network access declaration deadline for public and custom apps (configuration change)](https://since.dev/calendar/shopify/network-access-declaration-deadline-for-public-and-custom-apps) |  | `Add network access declaration in shopify.app.toml` | [source](https://shopify.dev/changelog/app-security-updates-new-protections-on-the-way) |
 | Dec 8, 2026 | [Shopify: Service account tokens no longer return app client secret (behavior change)](https://since.dev/calendar/shopify/service-account-tokens-no-longer-return-app-client-secret) |  | `For local work, unset the token variable and run shopify auth login. For app webhook trigger, pass --client-secret.` | [source](https://shopify.dev/changelog/service-account-tokens-no-longer-receive-app-client-secrets) |
 | Dec 8, 2026 | [Shopify: Network access declarations for custom apps installed outside your organization (configuration change)](https://since.dev/calendar/shopify/network-access-declarations-for-custom-apps-installed-outside-your-organization) |  | `Declare allowed_sources in the network_access section of shopify.app.toml` | [source](https://shopify.dev/changelog/network-access-declarations-are-now-required-for-apps-that-run-on-the-online-store) |

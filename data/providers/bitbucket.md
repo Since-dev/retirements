@@ -1,6 +1,6 @@
 # Bitbucket retirement and end of life dates
 
-Every dated retirement, removal and end of life for Bitbucket that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`bitbucket.json`](bitbucket.json).
+Every dated retirement, removal and end of life for Bitbucket that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`bitbucket.json`](bitbucket.json).
 
 ## Coming up
 
@@ -13,6 +13,7 @@ Every dated retirement, removal and end of life for Bitbucket that [Since.dev](h
 | Mar 3, 2028 | [Bitbucket 10.2 (LTS): end of life 2028-03-03](https://since.dev/calendar/bitbucket/10.2) |  |  | [source](https://endoflife.date/bitbucket) |
 | May 12, 2028 | [Bitbucket 10.3: end of life 2028-05-12](https://since.dev/calendar/bitbucket/10.3) |  |  | [source](https://endoflife.date/bitbucket) |
 | Jul 21, 2028 | [Bitbucket 10.4: end of life 2028-07-21](https://since.dev/calendar/bitbucket/10.4) |  |  | [source](https://endoflife.date/bitbucket) |
+| Sep 29, 2028 | [Bitbucket 10.5: end of life 2028-09-29](https://since.dev/calendar/bitbucket/10.5) |  |  | [source](https://endoflife.date/bitbucket) |
 
 ## Passed
 

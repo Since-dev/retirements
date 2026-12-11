@@ -1,6 +1,6 @@
 # Apache Pulsar retirement and end of life dates
 
-Every dated retirement, removal and end of life for Apache Pulsar that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`apache-pulsar.json`](apache-pulsar.json).
+Every dated retirement, removal and end of life for Apache Pulsar that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`apache-pulsar.json`](apache-pulsar.json).
 
 ## Coming up
 

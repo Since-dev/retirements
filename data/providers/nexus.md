@@ -1,12 +1,11 @@
 # Nexus Repository retirement and end of life dates
 
-Every dated retirement, removal and end of life for Nexus Repository that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`nexus.json`](nexus.json).
+Every dated retirement, removal and end of life for Nexus Repository that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`nexus.json`](nexus.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 10, 2026 | [Nexus Repository 3.81: end of life 2026-12-10](https://since.dev/calendar/nexus/3.81) |  |  | [source](https://endoflife.date/nexus) |
 | Jan 9, 2027 | [Nexus Repository 3.82: end of life 2027-01-09](https://since.dev/calendar/nexus/3.82) |  |  | [source](https://endoflife.date/nexus) |
 | Feb 12, 2027 | [Nexus Repository 3.83: end of life 2027-02-12](https://since.dev/calendar/nexus/3.83) |  |  | [source](https://endoflife.date/nexus) |
 | Mar 9, 2027 | [Nexus Repository 3.84: end of life 2027-03-09](https://since.dev/calendar/nexus/3.84) |  |  | [source](https://endoflife.date/nexus) |
@@ -29,6 +28,7 @@ Every dated retirement, removal and end of life for Nexus Repository that [Since
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 10, 2026 | [Nexus Repository 3.81: end of life 2026-12-10](https://since.dev/calendar/nexus/3.81) |  |  | [source](https://endoflife.date/nexus) |
 | Nov 6, 2026 | [Nexus Repository 3.80: end of life 2026-11-06](https://since.dev/calendar/nexus/3.80) |  |  | [source](https://endoflife.date/nexus) |
 | Oct 1, 2026 | [Nexus Repository 3.79: end of life 2026-10-01](https://since.dev/calendar/nexus/3.79) |  |  | [source](https://endoflife.date/nexus) |
 | Sep 4, 2026 | [Nexus Repository 3.78: end of life 2026-09-04](https://since.dev/calendar/nexus/3.78) |  |  | [source](https://endoflife.date/nexus) |

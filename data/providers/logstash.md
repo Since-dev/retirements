@@ -1,6 +1,6 @@
 # Logstash retirement and end of life dates
 
-Every dated retirement, removal and end of life for Logstash that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`logstash.json`](logstash.json).
+Every dated retirement, removal and end of life for Logstash that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`logstash.json`](logstash.json).
 
 ## Coming up
 
@@ -12,6 +12,7 @@ Every dated retirement, removal and end of life for Logstash that [Since.dev](ht
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 7, 2026 | [Logstash 9.4: end of life 2026-12-07](https://since.dev/calendar/logstash/9.4) |  |  | [source](https://endoflife.date/logstash) |
 | Aug 4, 2026 | [Logstash 9.3: end of life 2026-08-04](https://since.dev/calendar/logstash/9.3) |  |  | [source](https://endoflife.date/logstash) |
 | May 5, 2026 | [Logstash 9.2: end of life 2026-05-05](https://since.dev/calendar/logstash/9.2) |  |  | [source](https://endoflife.date/logstash) |
 | Feb 3, 2026 | [Logstash 9.1: end of life 2026-02-03](https://since.dev/calendar/logstash/9.1) |  |  | [source](https://endoflife.date/logstash) |

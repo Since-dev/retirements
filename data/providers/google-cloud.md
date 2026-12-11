@@ -1,6 +1,6 @@
 # Google Cloud retirement and end of life dates
 
-Every dated retirement, removal and end of life for Google Cloud that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`google-cloud.json`](google-cloud.json).
+Every dated retirement, removal and end of life for Google Cloud that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`google-cloud.json`](google-cloud.json).
 
 ## Coming up
 
@@ -25,7 +25,7 @@ Every dated retirement, removal and end of life for Google Cloud that [Since.dev
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 7, 2026 | [Google Cloud: Template share, unshare, and use permissions removed from Viewer and Reader roles (behavior change)](https://since.dev/calendar/google-cloud/template-share-unshare-and-use-permissions-removed-from-viewer-and-reader-roles) |  | `Use a role that includes these permissions, such as Application Integration Editor (roles/integrations.integrationEditor), Application Integration Admin (roles/integrations.integrationAdmin), Integrations Admin (roles/integrations.admin), Editor (roles/editor), or Owner (roles/owner).` | [source](https://docs.cloud.google.com/release-notes#December_07_2026) |
+| Dec 7, 2026 | [Google Cloud: Template share, unshare, and use permissions removed from viewer roles (behavior change)](https://since.dev/calendar/google-cloud/template-share-unshare-and-use-permissions-removed-from-viewer-roles) |  | `Use a role that includes these permissions, such as Application Integration Editor (roles/integrations.integrationEditor), Application Integration Admin (roles/integrations.integrationAdmin), Integrations Admin (roles/integrations.admin), Editor (roles/editor), or Owner (roles/owner).` | [source](https://docs.cloud.google.com/release-notes#December_07_2026) |
 | Dec 1, 2026 | [Google Cloud: Dialogflow default mTLS client certificate (new default)](https://since.dev/calendar/google-cloud/dialogflow-default-mtls-client-certificate) |  | `Update your server's trust store (and any certificate subject allowlists) to trust SSL.com Root Certification Authority RSA.` | [source](https://docs.cloud.google.com/release-notes#November_16_2026) |
 | Nov 25, 2026 | [Google Cloud: Automatic JAVA_TOOL_OPTIONS setting in Managed Airflow builds (configuration change)](https://since.dev/calendar/google-cloud/automatic-java-tool-options-setting-in-managed-airflow-builds) |  | `Upgrade your environment to one of the listed patched versions and remove any manual JAVA_TOOL_OPTIONS environment variable, or install the beam_pipe_deadlock_fix.py workaround plugin from GitHub in the plugins/ folder of your environment's bucket.` | [source](https://docs.cloud.google.com/release-notes#November_26_2026) |
 | Nov 25, 2026 | [Google Cloud: Cloud Number Registry discovery for projects without a designated project removed](https://since.dev/calendar/google-cloud/cloud-number-registry-discovery-for-projects-without-a-designated-project) |  | `Designate a project for your configuration, per Project designation enforcement` | [source](https://docs.cloud.google.com/release-notes#October_30_2026) |

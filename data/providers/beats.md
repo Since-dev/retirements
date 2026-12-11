@@ -1,6 +1,6 @@
 # Elastic Beats retirement and end of life dates
 
-Every dated retirement, removal and end of life for Elastic Beats that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`beats.json`](beats.json).
+Every dated retirement, removal and end of life for Elastic Beats that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`beats.json`](beats.json).
 
 ## Coming up
 
@@ -12,6 +12,7 @@ Every dated retirement, removal and end of life for Elastic Beats that [Since.de
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 7, 2026 | [Elastic Beats 9.4: end of life 2026-12-07](https://since.dev/calendar/beats/9.4) |  |  | [source](https://endoflife.date/beats) |
 | Aug 4, 2026 | [Elastic Beats 9.3: end of life 2026-08-04](https://since.dev/calendar/beats/9.3) |  |  | [source](https://endoflife.date/beats) |
 | May 5, 2026 | [Elastic Beats 9.2: end of life 2026-05-05](https://since.dev/calendar/beats/9.2) |  |  | [source](https://endoflife.date/beats) |
 | Feb 3, 2026 | [Elastic Beats 9.1: end of life 2026-02-03](https://since.dev/calendar/beats/9.1) |  |  | [source](https://endoflife.date/beats) |

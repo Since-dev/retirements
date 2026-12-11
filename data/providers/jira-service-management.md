@@ -1,6 +1,6 @@
 # Jira Service Management retirement and end of life dates
 
-Every dated retirement, removal and end of life for Jira Service Management that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`jira-service-management.json`](jira-service-management.json).
+Every dated retirement, removal and end of life for Jira Service Management that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`jira-service-management.json`](jira-service-management.json).
 
 ## Coming up
 
@@ -8,18 +8,18 @@ Every dated retirement, removal and end of life for Jira Service Management that
 | --- | --- | --- | --- | --- |
 | Jan 22, 2027 | [Jira Service Management 10.4: end of life 2027-01-22](https://since.dev/calendar/jira-service-management/10.4) |  |  | [source](https://endoflife.date/jira-service-management) |
 | Mar 12, 2027 | [Jira Service Management 10.5: end of life 2027-03-12](https://since.dev/calendar/jira-service-management/10.5) |  |  | [source](https://endoflife.date/jira-service-management) |
+| Mar 31, 2027 | [Jira Service Management 10.3 (LTS): end of life 2027-03-31](https://since.dev/calendar/jira-service-management/10.3) |  |  | [source](https://endoflife.date/jira-service-management) |
 | Apr 23, 2027 | [Jira Service Management 10.6: end of life 2027-04-23](https://since.dev/calendar/jira-service-management/10.6) |  |  | [source](https://endoflife.date/jira-service-management) |
 | Jun 13, 2027 | [Jira Service Management 10.7: end of life 2027-06-13](https://since.dev/calendar/jira-service-management/10.7) |  |  | [source](https://endoflife.date/jira-service-management) |
 | Aug 13, 2027 | [Jira Service Management 11.0: end of life 2027-08-13](https://since.dev/calendar/jira-service-management/11.0) |  |  | [source](https://endoflife.date/jira-service-management) |
 | Sep 24, 2027 | [Jira Service Management 11.1: end of life 2027-09-24](https://since.dev/calendar/jira-service-management/11.1) |  |  | [source](https://endoflife.date/jira-service-management) |
 | Nov 6, 2027 | [Jira Service Management 11.2: end of life 2027-11-06](https://since.dev/calendar/jira-service-management/11.2) |  |  | [source](https://endoflife.date/jira-service-management) |
-| Dec 3, 2027 | [Jira Service Management 11.3 (LTS): end of life 2027-12-03](https://since.dev/calendar/jira-service-management/11.3) |  |  | [source](https://endoflife.date/jira-service-management) |
+| Mar 31, 2028 | [Jira Service Management 11.3 (LTS): end of life 2028-03-31](https://since.dev/calendar/jira-service-management/11.3) |  |  | [source](https://endoflife.date/jira-service-management) |
 
 ## Passed
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 5, 2026 | [Jira Service Management 10.3 (LTS): end of life 2026-12-05](https://since.dev/calendar/jira-service-management/10.3) |  |  | [source](https://endoflife.date/jira-service-management) |
 | Nov 20, 2026 | [Jira Service Management 10.2: end of life 2026-11-20](https://since.dev/calendar/jira-service-management/10.2) |  |  | [source](https://endoflife.date/jira-service-management) |
 | Oct 9, 2026 | [Jira Service Management 10.1: end of life 2026-10-09](https://since.dev/calendar/jira-service-management/10.1) |  |  | [source](https://endoflife.date/jira-service-management) |
 | Aug 22, 2026 | [Jira Service Management 10.0: end of life 2026-08-22](https://since.dev/calendar/jira-service-management/10.0) |  |  | [source](https://endoflife.date/jira-service-management) |

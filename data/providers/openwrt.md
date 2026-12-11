@@ -1,10 +1,12 @@
 # OpenWrt retirement and end of life dates
 
-Every dated retirement, removal and end of life for OpenWrt that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`openwrt.json`](openwrt.json).
+Every dated retirement, removal and end of life for OpenWrt that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`openwrt.json`](openwrt.json).
 
 ## Coming up
 
-No dates ahead are listed right now.
+| Date | What | Platform | Replacement | Source |
+| --- | --- | --- | --- | --- |
+| Feb 28, 2027 | [OpenWrt 25.12: end of life 2027-02-28](https://since.dev/calendar/openwrt/25.12) |  |  | [source](https://endoflife.date/openwrt) |
 
 ## Passed
 

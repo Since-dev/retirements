@@ -9,7 +9,7 @@ Free, with no key and no account:
 - RSS feed: `https://api.since.dev/v1/calendar.rss?kind=model`
 - The files in [`data/`](data), under CC BY 4.0
 
-As of Dec 10, 2026: 9,218 dates across 534 providers, 617 for AI models, 84 for provider APIs and 8,517 for runtimes and other software.
+As of Dec 11, 2026: 9,227 dates across 534 providers, 617 for AI models, 84 for provider APIs and 8,526 for runtimes and other software.
 
 A model often retires on different dates on different platforms (the provider's own API, Azure, Amazon Bedrock, Google Vertex AI), so each platform's date is its own entry.
 
@@ -73,7 +73,7 @@ Each JSON file is an array with one entry per line.
 - For any public GitHub repository, a scan shows which of these dates its code hits: [since.dev/scan](https://since.dev/scan)
 
 ```sh
-curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-12-10") | {modelId, date, replacement}'
+curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-12-11") | {modelId, date, replacement}'
 ```
 
 ## License

@@ -1,12 +1,11 @@
 # Kuma retirement and end of life dates
 
-Every dated retirement, removal and end of life for Kuma that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`kuma.json`](kuma.json).
+Every dated retirement, removal and end of life for Kuma that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`kuma.json`](kuma.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 10, 2026 | [Kuma 2.11: end of life 2026-12-10](https://since.dev/calendar/kuma/2.11) |  |  | [source](https://endoflife.date/kuma) |
 | Jun 12, 2027 | [Kuma 2.14: end of life 2027-06-12](https://since.dev/calendar/kuma/2.14) |  |  | [source](https://endoflife.date/kuma) |
 | Oct 15, 2027 | [Kuma 3.0: end of life 2027-10-15](https://since.dev/calendar/kuma/3.0) |  |  | [source](https://endoflife.date/kuma) |
 | Dec 22, 2027 | [Kuma 2.13: end of life 2027-12-22](https://since.dev/calendar/kuma/2.13) |  |  | [source](https://endoflife.date/kuma) |
@@ -15,6 +14,7 @@ Every dated retirement, removal and end of life for Kuma that [Since.dev](https:
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 10, 2026 | [Kuma 2.11: end of life 2026-12-10](https://since.dev/calendar/kuma/2.11) |  |  | [source](https://endoflife.date/kuma) |
 | Oct 22, 2026 | [Kuma 2.9: end of life 2026-10-22](https://since.dev/calendar/kuma/2.9) |  |  | [source](https://endoflife.date/kuma) |
 | Oct 19, 2026 | [Kuma 2.7 (LTS): end of life 2026-10-19](https://since.dev/calendar/kuma/2.7) |  |  | [source](https://endoflife.date/kuma) |
 | Sep 9, 2026 | [Kuma 2.12: end of life 2026-09-09](https://since.dev/calendar/kuma/2.12) |  |  | [source](https://endoflife.date/kuma) |

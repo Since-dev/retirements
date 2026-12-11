@@ -1,6 +1,6 @@
 # Meilisearch retirement and end of life dates
 
-Every dated retirement, removal and end of life for Meilisearch that [Since.dev](https://since.dev) tracks, as of Dec 10, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`meilisearch.json`](meilisearch.json).
+Every dated retirement, removal and end of life for Meilisearch that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`meilisearch.json`](meilisearch.json).
 
 ## Coming up
 
@@ -10,6 +10,7 @@ No dates ahead are listed right now.
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 7, 2026 | [Meilisearch 1.59: end of life 2026-12-07](https://since.dev/calendar/meilisearch/1.59) |  |  | [source](https://endoflife.date/meilisearch) |
 | Nov 30, 2026 | [Meilisearch 1.58: end of life 2026-11-30](https://since.dev/calendar/meilisearch/1.58) |  |  | [source](https://endoflife.date/meilisearch) |
 | Nov 23, 2026 | [Meilisearch 1.57: end of life 2026-11-23](https://since.dev/calendar/meilisearch/1.57) |  |  | [source](https://endoflife.date/meilisearch) |
 | Nov 16, 2026 | [Meilisearch 1.56: end of life 2026-11-16](https://since.dev/calendar/meilisearch/1.56) |  |  | [source](https://endoflife.date/meilisearch) |
