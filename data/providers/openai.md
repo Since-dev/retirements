@@ -1,23 +1,11 @@
 # OpenAI retirement and end of life dates
 
-Every dated retirement, removal and end of life for OpenAI that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`openai.json`](openai.json).
+Every dated retirement, removal and end of life for OpenAI that [Since.dev](https://since.dev) tracks, as of Dec 12, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`openai.json`](openai.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 11, 2026 | [gpt-5-2025-08-07 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-2025-08-07) |  | `gpt-6.2-sol` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Dec 11, 2026 | [gpt-5-pro-2025-10-06 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-pro-2025-10-06) |  | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Dec 11, 2026 | [gpt-5-mini-2025-08-07 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-mini-2025-08-07) |  | `gpt-6.1-terra` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Dec 11, 2026 | [gpt-5-mini on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-mini) |  | `gpt-6.1-terra` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Dec 11, 2026 | [gpt-5 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5) |  | `gpt-6.2-sol` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Dec 11, 2026 | [o3-pro on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3-pro) |  | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Dec 11, 2026 | [o3 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3) |  | `gpt-6.2-sol` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Dec 11, 2026 | [o3-2025-04-16 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3-2025-04-16) |  | `gpt-6.2-sol` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Dec 11, 2026 | [gpt-5-pro on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-pro) |  | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Dec 11, 2026 | [o3-pro-2025-06-10 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3-pro-2025-06-10) |  | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Dec 11, 2026 | [gpt-5-nano-2025-08-07 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-nano-2025-08-07) |  | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations) |
-| Dec 11, 2026 | [gpt-5-nano on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-nano) |  | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations) |
 | Dec 15, 2026 | [self-serve fine-tuning is removed on 2026-12-15](https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning) |  |  | [source](https://developers.openai.com/api/docs/deprecations) |
 | Dec 15, 2026 | [self-serve fine-tuning jobs is removed on 2026-12-15](https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning-jobs) |  |  | [source](https://developers.openai.com/api/docs/deprecations) |
 | Dec 15, 2026 | [Self-serve fine-tuning job creation is removed on 2026-12-15](https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning-job-creation) |  | `See the fine-tuning timeline.` | [source](https://developers.openai.com/api/docs/deprecations) |
@@ -134,6 +122,18 @@ Every dated retirement, removal and end of life for OpenAI that [Since.dev](http
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 11, 2026 | [gpt-5-nano on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-nano) |  | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations) |
+| Dec 11, 2026 | [gpt-5-nano-2025-08-07 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-nano-2025-08-07) |  | `gpt-6-luna` | [source](https://developers.openai.com/api/docs/deprecations) |
+| Dec 11, 2026 | [o3-pro-2025-06-10 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3-pro-2025-06-10) |  | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` | [source](https://developers.openai.com/api/docs/deprecations) |
+| Dec 11, 2026 | [gpt-5-pro on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-pro) |  | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` | [source](https://developers.openai.com/api/docs/deprecations) |
+| Dec 11, 2026 | [o3-2025-04-16 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3-2025-04-16) |  | `gpt-6.2-sol` | [source](https://developers.openai.com/api/docs/deprecations) |
+| Dec 11, 2026 | [o3 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3) |  | `gpt-6.2-sol` | [source](https://developers.openai.com/api/docs/deprecations) |
+| Dec 11, 2026 | [o3-pro on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3-pro) |  | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` | [source](https://developers.openai.com/api/docs/deprecations) |
+| Dec 11, 2026 | [gpt-5 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5) |  | `gpt-6.2-sol` | [source](https://developers.openai.com/api/docs/deprecations) |
+| Dec 11, 2026 | [gpt-5-mini on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-mini) |  | `gpt-6.1-terra` | [source](https://developers.openai.com/api/docs/deprecations) |
+| Dec 11, 2026 | [gpt-5-mini-2025-08-07 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-mini-2025-08-07) |  | `gpt-6.1-terra` | [source](https://developers.openai.com/api/docs/deprecations) |
+| Dec 11, 2026 | [gpt-5-pro-2025-10-06 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-pro-2025-10-06) |  | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` | [source](https://developers.openai.com/api/docs/deprecations) |
+| Dec 11, 2026 | [gpt-5-2025-08-07 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-2025-08-07) |  | `gpt-6.2-sol` | [source](https://developers.openai.com/api/docs/deprecations) |
 | Dec 8, 2026 | [gpt-chat-latest-2026-05-28 on Microsoft Foundry: retirement 2026-12-08](https://since.dev/calendar/openai/gpt-chat-latest-2026-05-28/azure) | Microsoft Foundry |  | [source](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule) |
 | Dec 1, 2026 | [gpt-image-1-mini on OpenAI API: retirement 2026-12-01](https://since.dev/calendar/openai/gpt-image-1-mini) |  | `gpt-image-2.6-sunburst or gpt-image-2.6-flare` | [source](https://developers.openai.com/api/docs/deprecations) |
 | Dec 1, 2026 | [gpt-image-1.5 on OpenAI API: retirement 2026-12-01](https://since.dev/calendar/openai/gpt-image-1.5) |  | `gpt-image-2.6-sunburst or gpt-image-2.6-flare` | [source](https://developers.openai.com/api/docs/deprecations) |

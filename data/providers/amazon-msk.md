@@ -1,6 +1,6 @@
 # Amazon MSK retirement and end of life dates
 
-Every dated retirement, removal and end of life for Amazon MSK that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`amazon-msk.json`](amazon-msk.json).
+Every dated retirement, removal and end of life for Amazon MSK that [Since.dev](https://since.dev) tracks, as of Dec 12, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`amazon-msk.json`](amazon-msk.json).
 
 ## Coming up
 

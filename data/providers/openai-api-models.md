@@ -1,17 +1,11 @@
 # OpenAI API Models retirement and end of life dates
 
-Every dated retirement, removal and end of life for OpenAI API Models that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`openai-api-models.json`](openai-api-models.json).
+Every dated retirement, removal and end of life for OpenAI API Models that [Since.dev](https://since.dev) tracks, as of Dec 12, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`openai-api-models.json`](openai-api-models.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 11, 2026 | [OpenAI GPT-5 mini: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/gpt-5-mini) |  |  | [source](https://endoflife.date/openai-api-models) |
-| Dec 11, 2026 | [OpenAI GPT-5: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/gpt-5) |  |  | [source](https://endoflife.date/openai-api-models) |
-| Dec 11, 2026 | [OpenAI GPT-5 pro: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/gpt-5-pro) |  |  | [source](https://endoflife.date/openai-api-models) |
-| Dec 11, 2026 | [OpenAI o3: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/o3) |  |  | [source](https://endoflife.date/openai-api-models) |
-| Dec 11, 2026 | [OpenAI GPT-5 nano: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/gpt-5-nano) |  |  | [source](https://endoflife.date/openai-api-models) |
-| Dec 11, 2026 | [OpenAI o3-pro: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/o3-pro) |  |  | [source](https://endoflife.date/openai-api-models) |
 | Jan 6, 2027 | [OpenAI TTS-1 HD: end of life 2027-01-06](https://since.dev/calendar/openai-api-models/tts-1-hd) |  |  | [source](https://endoflife.date/openai-api-models) |
 | Jan 6, 2027 | [OpenAI TTS-1: end of life 2027-01-06](https://since.dev/calendar/openai-api-models/tts-1) |  |  | [source](https://endoflife.date/openai-api-models) |
 | Jan 6, 2027 | [OpenAI GPT-4o mini TTS: end of life 2027-01-06](https://since.dev/calendar/openai-api-models/gpt-4o-mini-tts) |  |  | [source](https://endoflife.date/openai-api-models) |
@@ -38,6 +32,12 @@ Every dated retirement, removal and end of life for OpenAI API Models that [Sinc
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 11, 2026 | [OpenAI o3-pro: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/o3-pro) |  |  | [source](https://endoflife.date/openai-api-models) |
+| Dec 11, 2026 | [OpenAI GPT-5 nano: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/gpt-5-nano) |  |  | [source](https://endoflife.date/openai-api-models) |
+| Dec 11, 2026 | [OpenAI o3: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/o3) |  |  | [source](https://endoflife.date/openai-api-models) |
+| Dec 11, 2026 | [OpenAI GPT-5 pro: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/gpt-5-pro) |  |  | [source](https://endoflife.date/openai-api-models) |
+| Dec 11, 2026 | [OpenAI GPT-5: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/gpt-5) |  |  | [source](https://endoflife.date/openai-api-models) |
+| Dec 11, 2026 | [OpenAI GPT-5 mini: end of life 2026-12-11](https://since.dev/calendar/openai-api-models/gpt-5-mini) |  |  | [source](https://endoflife.date/openai-api-models) |
 | Dec 1, 2026 | [OpenAI chatgpt-image-latest: end of life 2026-12-01](https://since.dev/calendar/openai-api-models/chatgpt-image-latest) |  |  | [source](https://endoflife.date/openai-api-models) |
 | Dec 1, 2026 | [OpenAI GPT Image 1 mini: end of life 2026-12-01](https://since.dev/calendar/openai-api-models/gpt-image-1-mini) |  |  | [source](https://endoflife.date/openai-api-models) |
 | Dec 1, 2026 | [OpenAI GPT Image 1.5: end of life 2026-12-01](https://since.dev/calendar/openai-api-models/gpt-image-1.5) |  |  | [source](https://endoflife.date/openai-api-models) |

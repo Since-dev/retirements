@@ -1,6 +1,6 @@
 # LangChain retirement and end of life dates
 
-Every dated retirement, removal and end of life for LangChain that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`langchain.json`](langchain.json).
+Every dated retirement, removal and end of life for LangChain that [Since.dev](https://since.dev) tracks, as of Dec 12, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`langchain.json`](langchain.json).
 
 ## Coming up
 
@@ -15,5 +15,6 @@ Every dated retirement, removal and end of life for LangChain that [Since.dev](h
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 10, 2026 | [LangChain: Sandbox callback keys in platform JWKS removed](https://since.dev/calendar/langchain/sandbox-callback-keys-in-platform-jwks) |  | `Read sandbox callback keys from /api/v2/sandboxes/jwks.json on your API host` | [source](https://docs.langchain.com/langsmith/changelog#november-30-december-7-2026) |
 | Oct 31, 2026 | [LangChain: Turns view in thread detail deprecated](https://since.dev/calendar/langchain/turns-view-in-thread-detail) |  | `Messages or Details view` | [source](https://docs.langchain.com/langsmith/changelog#august-10-17-2026) |
 | Sep 14, 2026 | [LangChain: SaaS extended trace retention above 180 days (behavior change)](https://since.dev/calendar/langchain/saas-extended-trace-retention-above-180-days) |  | `Extended retention of at most 180 days; settings above 180 days are applied as 180 days for new traces and new settings above 180 days are rejected` | [source](https://docs.langchain.com/langsmith/changelog#september-7-14-2026) |

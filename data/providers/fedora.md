@@ -1,6 +1,6 @@
 # Fedora Linux retirement and end of life dates
 
-Every dated retirement, removal and end of life for Fedora Linux that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`fedora.json`](fedora.json).
+Every dated retirement, removal and end of life for Fedora Linux that [Since.dev](https://since.dev) tracks, as of Dec 12, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`fedora.json`](fedora.json).
 
 ## Coming up
 
@@ -13,7 +13,7 @@ Every dated retirement, removal and end of life for Fedora Linux that [Since.dev
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Dec 1, 2026 | [Fedora Linux 43: end of life 2026-12-01](https://since.dev/calendar/fedora/43) |  |  | [source](https://endoflife.date/fedora) |
+| Dec 2, 2026 | [Fedora Linux 43: end of life 2026-12-02](https://since.dev/calendar/fedora/43) |  |  | [source](https://endoflife.date/fedora) |
 | May 27, 2026 | [Fedora Linux 42 (Adams): end of life 2026-05-27](https://since.dev/calendar/fedora/42) |  |  | [source](https://endoflife.date/fedora) |
 | Dec 15, 2025 | [Fedora Linux 41: end of life 2025-12-15](https://since.dev/calendar/fedora/41) |  |  | [source](https://endoflife.date/fedora) |
 | May 13, 2025 | [Fedora Linux 40: end of life 2025-05-13](https://since.dev/calendar/fedora/40) |  |  | [source](https://endoflife.date/fedora) |

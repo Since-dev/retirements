@@ -1,10 +1,12 @@
 # Mautic retirement and end of life dates
 
-Every dated retirement, removal and end of life for Mautic that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`mautic.json`](mautic.json).
+Every dated retirement, removal and end of life for Mautic that [Since.dev](https://since.dev) tracks, as of Dec 12, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`mautic.json`](mautic.json).
 
 ## Coming up
 
-No dates ahead are listed right now.
+| Date | What | Platform | Replacement | Source |
+| --- | --- | --- | --- | --- |
+| Dec 31, 2027 | [Mautic 7.3 (LTS): end of life 2027-12-31](https://since.dev/calendar/mautic/7.3) |  |  | [source](https://endoflife.date/mautic) |
 
 ## Passed
 

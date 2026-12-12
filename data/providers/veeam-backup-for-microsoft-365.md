@@ -1,6 +1,6 @@
 # Veeam Backup for Microsoft 365 retirement and end of life dates
 
-Every dated retirement, removal and end of life for Veeam Backup for Microsoft 365 that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`veeam-backup-for-microsoft-365.json`](veeam-backup-for-microsoft-365.json).
+Every dated retirement, removal and end of life for Veeam Backup for Microsoft 365 that [Since.dev](https://since.dev) tracks, as of Dec 12, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`veeam-backup-for-microsoft-365.json`](veeam-backup-for-microsoft-365.json).
 
 ## Coming up
 

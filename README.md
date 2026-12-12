@@ -9,7 +9,7 @@ Free, with no key and no account:
 - RSS feed: `https://api.since.dev/v1/calendar.rss?kind=model`
 - The files in [`data/`](data), under CC BY 4.0
 
-As of Dec 11, 2026: 9,227 dates across 534 providers, 617 for AI models, 84 for provider APIs and 8,526 for runtimes and other software.
+As of Dec 12, 2026: 9,253 dates across 534 providers, 633 for AI models, 84 for provider APIs and 8,536 for runtimes and other software.
 
 A model often retires on different dates on different platforms (the provider's own API, Azure, Amazon Bedrock, Google Vertex AI), so each platform's date is its own entry.
 
@@ -17,18 +17,6 @@ A model often retires on different dates on different platforms (the provider's 
 
 | Date | What | Replacement |
 | --- | --- | --- |
-| Dec 11, 2026 | [gpt-5-2025-08-07 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-2025-08-07) | `gpt-6.2-sol` |
-| Dec 11, 2026 | [gpt-5-pro-2025-10-06 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-pro-2025-10-06) | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` |
-| Dec 11, 2026 | [gpt-5-mini-2025-08-07 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-mini-2025-08-07) | `gpt-6.1-terra` |
-| Dec 11, 2026 | [gpt-5-mini on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-mini) | `gpt-6.1-terra` |
-| Dec 11, 2026 | [gpt-5 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5) | `gpt-6.2-sol` |
-| Dec 11, 2026 | [o3-pro on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3-pro) | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` |
-| Dec 11, 2026 | [o3 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3) | `gpt-6.2-sol` |
-| Dec 11, 2026 | [o3-2025-04-16 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3-2025-04-16) | `gpt-6.2-sol` |
-| Dec 11, 2026 | [gpt-5-pro on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-pro) | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` |
-| Dec 11, 2026 | [o3-pro-2025-06-10 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/o3-pro-2025-06-10) | `gpt-6.2-sol (reasoning.mode: pro) in the Responses API` |
-| Dec 11, 2026 | [gpt-5-nano-2025-08-07 on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-nano-2025-08-07) | `gpt-6-luna` |
-| Dec 11, 2026 | [gpt-5-nano on OpenAI API: retirement 2026-12-11](https://since.dev/calendar/openai/gpt-5-nano) | `gpt-6-luna` |
 | Dec 13, 2026 | [gemini-live-2.5-flash-native-audio on Vertex AI: retirement no sooner than 2026-12-13](https://since.dev/calendar/google/gemini-live-2.5-flash-native-audio/vertex) | `gemini-3.8-live` |
 | Dec 15, 2026 | [self-serve fine-tuning is removed on 2026-12-15](https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning) |  |
 | Dec 15, 2026 | [self-serve fine-tuning jobs is removed on 2026-12-15](https://since.dev/calendar/openai/api.openai.com/self-serve-fine-tuning-jobs) |  |
@@ -47,6 +35,18 @@ A model often retires on different dates on different platforms (the provider's 
 | Jan 6, 2027 | [tts-1-hd on OpenAI API: retirement 2027-01-06](https://since.dev/calendar/openai/tts-1-hd) | `gpt-realtime-2.1-mini` |
 | Jan 6, 2027 | [gpt-4o-mini-tts-2025-12-15 on OpenAI API: retirement 2027-01-06](https://since.dev/calendar/openai/gpt-4o-mini-tts-2025-12-15) | `gpt-realtime-2.1-mini` |
 | Jan 8, 2027 | [anthropic.claude-opus-4-1-20250805-v1:0 on Amazon Bedrock: retirement 2027-01-08 in us-east-1, us-east-2 and us-west-2](https://since.dev/calendar/anthropic/anthropic.claude-opus-4-1-20250805-v1-0/bedrock) |  |
+| Jan 11, 2027 | [GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and service_tier: fast or priority is removed on 2027-01-11](https://since.dev/calendar/openai/api.openai.com/gpt-5.2-gpt-5.4-and-gpt-5.4-mini-with-eu-data-residency-and-service-tier-fast-or-priority) | `The same models with EU data residency and Standard processing (service_tier: default), or the GPT-6.2 model family.` |
+| Jan 12, 2027 | [gpt-chat-latest-2026-08-06 on Microsoft Foundry: retirement 2027-01-12](https://since.dev/calendar/openai/gpt-chat-latest-2026-08-06/azure) |  |
+| Jan 14, 2027 | [gpt-4o-2024-05-13 on Microsoft Foundry: retirement 2027-01-14](https://since.dev/calendar/openai/gpt-4o-2024-05-13/azure) | `gpt-5.1` |
+| Jan 14, 2027 | [gpt-4.1-2025-04-14 on OpenAI API: retirement 2027-01-14](https://since.dev/calendar/openai/gpt-4.1-2025-04-14) | `gpt-6-luna` |
+| Jan 14, 2027 | [gpt-4o-mini-2024-07-18 on OpenAI API: retirement 2027-01-14](https://since.dev/calendar/openai/gpt-4o-mini-2024-07-18) | `gpt-6-luna` |
+| Jan 14, 2027 | [gpt-4.1-mini-2025-04-14 on OpenAI API: retirement 2027-01-14](https://since.dev/calendar/openai/gpt-4.1-mini-2025-04-14) | `gpt-6-luna` |
+| Jan 14, 2027 | [gpt-4o-2024-08-06 on OpenAI API: retirement 2027-01-14](https://since.dev/calendar/openai/gpt-4o-2024-08-06) | `gpt-6-luna` |
+| Jan 14, 2027 | [gpt-4o-2024-11-20 on OpenAI API: retirement 2027-01-14](https://since.dev/calendar/openai/gpt-4o-2024-11-20) | `gpt-6-luna` |
+| Jan 15, 2027 | [claude-opus-5-5-fast on Microsoft Foundry: retirement 2027-01-15](https://since.dev/calendar/anthropic/claude-opus-5-5-fast/azure) |  |
+| Jan 15, 2027 | [Cohere-parse-v5 on Microsoft Foundry: retirement 2027-01-15](https://since.dev/calendar/cohere/cohere-parse-v5/azure) |  |
+| Jan 17, 2027 | [Phi-4-reasoning on Microsoft Foundry: retirement 2027-01-17](https://since.dev/calendar/microsoft/phi-4-reasoning/azure) | `microsoft--phi-4` |
+| Jan 17, 2027 | [Phi-4-multimodal-instruct on Microsoft Foundry: retirement 2027-01-17](https://since.dev/calendar/microsoft/phi-4-multimodal-instruct/azure) | `microsoft--phi-4` |
 
 The full list, with a page for every date: [since.dev/calendar](https://since.dev/calendar).
 
@@ -73,7 +73,7 @@ Each JSON file is an array with one entry per line.
 - For any public GitHub repository, a scan shows which of these dates its code hits: [since.dev/scan](https://since.dev/scan)
 
 ```sh
-curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-12-11") | {modelId, date, replacement}'
+curl -s https://raw.githubusercontent.com/Since-dev/retirements/main/data/models.json | jq '.[] | select(.provider == "openai" and .date >= "2026-12-12") | {modelId, date, replacement}'
 ```
 
 ## License

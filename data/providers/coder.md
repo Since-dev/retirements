@@ -1,6 +1,6 @@
 # Coder retirement and end of life dates
 
-Every dated retirement, removal and end of life for Coder that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`coder.json`](coder.json).
+Every dated retirement, removal and end of life for Coder that [Since.dev](https://since.dev) tracks, as of Dec 12, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`coder.json`](coder.json).
 
 ## Coming up
 
@@ -10,6 +10,7 @@ No dates ahead are listed right now.
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
+| Dec 1, 2026 | [Coder 2.37: end of life 2026-12-01](https://since.dev/calendar/coder/2.37) |  |  | [source](https://endoflife.date/coder) |
 | Nov 3, 2026 | [Coder 2.36: end of life 2026-11-03](https://since.dev/calendar/coder/2.36) |  |  | [source](https://endoflife.date/coder) |
 | Oct 6, 2026 | [Coder 2.35: end of life 2026-10-06](https://since.dev/calendar/coder/2.35) |  |  | [source](https://endoflife.date/coder) |
 | Sep 1, 2026 | [Coder 2.34 (ESR): end of life 2026-09-01](https://since.dev/calendar/coder/2.34) |  |  | [source](https://endoflife.date/coder) |

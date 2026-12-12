@@ -1,12 +1,12 @@
 # KDE Plasma retirement and end of life dates
 
-Every dated retirement, removal and end of life for KDE Plasma that [Since.dev](https://since.dev) tracks, as of Dec 11, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`kde-plasma.json`](kde-plasma.json).
+Every dated retirement, removal and end of life for KDE Plasma that [Since.dev](https://since.dev) tracks, as of Dec 12, 2026. Each date has its own page on [since.dev](https://since.dev/calendar), linked from "What". The same data as JSON is in [`kde-plasma.json`](kde-plasma.json).
 
 ## Coming up
 
 | Date | What | Platform | Replacement | Source |
 | --- | --- | --- | --- | --- |
-| Aug 31, 2029 | [KDE Plasma 6.6 (LTS): end of life 2029-08-31](https://since.dev/calendar/kde-plasma/6.6) |  |  | [source](https://endoflife.date/kde-plasma) |
+| Feb 17, 2029 | [KDE Plasma 6.6 (LTS): end of life 2029-02-17](https://since.dev/calendar/kde-plasma/6.6) |  |  | [source](https://endoflife.date/kde-plasma) |
 
 ## Passed
 
